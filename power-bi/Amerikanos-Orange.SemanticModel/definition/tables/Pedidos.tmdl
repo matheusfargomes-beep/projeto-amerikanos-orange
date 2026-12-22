@@ -1,0 +1,43 @@
+table Pedidos
+	lineageTag: 6d267c99-6648-a8c8-ff4f-20557de7f6df
+
+	column id_pedido
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 36c475c4-51cd-26f0-6e79-6841e741e7d4
+		summarizeBy: none
+		sourceColumn: id_pedido
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		lineageTag: 083eb07f-caf6-78c6-5501-698e4e9dfe43
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+	column data_pedido
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 1db578ae-695f-fd73-b759-eeea16243ad8
+		summarizeBy: none
+		sourceColumn: data_pedido
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column status
+		dataType: string
+		lineageTag: 934a1e59-8e2c-2c3b-519e-531b4cb5e8fe
+		summarizeBy: none
+		sourceColumn: status
+
+	partition Pedidos = m
+		mode: import
+		source =
+				let
+				    Arquivo = Csv.Document(File.Contents(PastaDados & "pedidos.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Arquivo, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_pedido", Int64.Type}, {"id_cliente", Int64.Type}, {"data_pedido", type date}, {"status", type text}}, "en-US")
+				in
+				    Tipos
+

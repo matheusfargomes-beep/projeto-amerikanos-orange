@@ -1,0 +1,52 @@
+table Itens
+	lineageTag: 82b7a5e9-d1c6-9f6c-a533-fda74c18f6a0
+
+	column id_item_pedido
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: ccf28e53-a0f8-2867-7dbb-2175c41af270
+		summarizeBy: none
+		sourceColumn: id_item_pedido
+
+	column id_pedido
+		dataType: int64
+		isHidden
+		lineageTag: 6360fc1f-5c54-40ae-bf20-363f24f1a809
+		summarizeBy: none
+		sourceColumn: id_pedido
+
+	column produto
+		dataType: string
+		lineageTag: c9db7a4d-4d8c-8fd5-57d6-7645e73f9fc3
+		summarizeBy: none
+		sourceColumn: produto
+
+	column quantidade
+		dataType: int64
+		lineageTag: 34420c9c-75fe-f655-8fc3-0b3f45b24d06
+		summarizeBy: none
+		sourceColumn: quantidade
+
+	column preco_unitario
+		dataType: decimal
+		lineageTag: c552fb12-a465-8489-1d41-1c69942370ae
+		summarizeBy: none
+		sourceColumn: preco_unitario
+
+	column preco_total
+		dataType: decimal
+		lineageTag: 6470d602-4529-a10e-8ccd-4373f980c50e
+		summarizeBy: none
+		sourceColumn: preco_total
+
+	partition Itens = m
+		mode: import
+		source =
+				let
+				    Arquivo = Csv.Document(File.Contents(PastaDados & "itens.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Arquivo, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_item_pedido", Int64.Type}, {"id_pedido", Int64.Type}, {"produto", type text}, {"quantidade", Int64.Type}, {"preco_unitario", Currency.Type}, {"preco_total", Currency.Type}}, "en-US")
+				in
+				    Tipos
+

@@ -1,0 +1,102 @@
+table Medidas
+	lineageTag: 248c9511-64a3-5e1e-91ff-0267c0f666ea
+
+	/// Soma dos itens. Pedido cancelado não conta.
+	measure Faturamento = CALCULATE(SUM(Itens[preco_total]), KEEPFILTERS(Pedidos[status] <> "Cancelado"))
+		formatString: "R$" #,0
+		lineageTag: 1259e21c-b146-b299-d9e6-ef382b890019
+
+	/// Mesmos dias, um ano antes. SAMEPERIODLASTYEAR não serve aqui: com o ano ainda aberto, ela puxa dezembro inteiro.
+	measure 'Ano anterior' =
+			VAR inicio = EDATE(MIN(Calendario[Data]), -12)
+			VAR fim = EDATE(MAX(Calendario[Data]), -12)
+			RETURN
+			    CALCULATE([Faturamento], REMOVEFILTERS(Calendario), DATESBETWEEN(Calendario[Data], inicio, fim))
+		formatString: "R$" #,0
+		lineageTag: bafa3853-8013-2732-9c18-881b879bee07
+
+	/// Compara com os mesmos dias do ano anterior.
+	measure 'Variação sobre o ano anterior' =
+			VAR anterior = [Ano anterior]
+			RETURN
+			    IF(NOT ISBLANK(anterior), DIVIDE([Faturamento] - anterior, anterior))
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: ca72e6bd-775d-22d7-5cd5-6a198fb89eb6
+
+	/// Pedidos sem os cancelados.
+	measure 'Pedidos válidos' = CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(Pedidos[status] <> "Cancelado"))
+		formatString: #,0
+		lineageTag: 11845922-1052-4a2d-bfc5-ec8001696df0
+
+	/// Faturamento dividido pelos pedidos válidos.
+	measure 'Ticket médio' = DIVIDE([Faturamento], [Pedidos válidos])
+		formatString: "R$" #,0.00
+		lineageTag: 4d2b622b-6330-e9ac-fc4b-336ec334ce71
+
+	/// Parte dos pedidos que foi cancelada.
+	measure Cancelamento =
+			DIVIDE(
+			    CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(Pedidos[status] = "Cancelado")),
+			    COUNTROWS(Pedidos)
+			)
+		formatString: 0.0%
+		lineageTag: a41d89b4-ad22-a8ac-ccbe-be0bd344ace7
+
+	/// Cada cliente conta uma vez, mesmo com vários endereços.
+	measure 'Clientes cadastrados' = COUNTROWS(Clientes)
+		formatString: #,0
+		lineageTag: ae4692e4-ef8a-6cc4-7cdc-45733fc40d5a
+
+	/// Média por cliente, não por endereço.
+	measure 'Idade média' = AVERAGE(Clientes[idade])
+		formatString: 0.0
+		lineageTag: 433d9903-036a-3e5e-3b7c-3db427c20e4a
+
+	/// Mesma regra da vw_quantidade_cliente_menos21.
+	measure 'Menores de 21' = CALCULATE(COUNTROWS(Clientes), KEEPFILTERS(Clientes[idade] < 21))
+		formatString: #,0
+		lineageTag: 00f133ba-3d68-f70e-aad4-d6dfb5798a32
+
+	/// Mesma regra da vw_qntd_cliente_gmail.
+	measure 'Usam Gmail' = CALCULATE(COUNTROWS(Clientes), KEEPFILTERS(Clientes[usa_gmail] = 1))
+		formatString: #,0
+		lineageTag: d7a78b6c-74aa-3f86-063c-407d76b71608
+
+	/// Mesma regra da vw_municipio_clientes_50.
+	measure 'Cidade com mais clientes 50+' =
+			VAR porCidade =
+			    ADDCOLUMNS(
+			        VALUES(Clientes[cidade]),
+			        "@qtd", CALCULATE(COUNTROWS(Clientes), Clientes[idade] > 50)
+			    )
+			VAR primeira = TOPN(1, porCidade, [@qtd], DESC, Clientes[cidade], ASC)
+			RETURN
+			    MAXX(primeira, Clientes[cidade] & " (" & [@qtd] & ")")
+		lineageTag: 3220a605-9d2c-33e0-c294-86a7b6f61dfa
+
+	/// Mais de 6 meses sem atualizar o endereço.
+	measure 'Cadastros críticos' = CALCULATE(COUNTROWS(Clientes), KEEPFILTERS(Clientes[situacao_cadastro] = "Crítico"))
+		formatString: #,0
+		lineageTag: ad3b5ba4-9eaf-5f24-1bcc-014dc4569f7e
+
+	/// Parte da base com cadastro crítico.
+	measure 'Cadastro crítico' = DIVIDE([Cadastros críticos], [Clientes cadastrados])
+		formatString: 0.0%
+		lineageTag: 88e6ac5c-fbff-51a8-ee0d-97a59d32bf3a
+
+	/// Média de meses desde a última atualização.
+	measure 'Meses parado, em média' = AVERAGE(Clientes[meses_sem_atualizar])
+		formatString: 0.0
+		lineageTag: b5d001b0-f6f5-cca0-619f-47833eaffc11
+
+	column vazio
+		isHidden
+		lineageTag: 03bc2893-842b-3f8a-57cb-574abae41440
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [vazio]
+
+	partition Medidas = calculated
+		mode: import
+		source = ROW("vazio", BLANK())
+

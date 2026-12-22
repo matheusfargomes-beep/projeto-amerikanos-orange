@@ -1,0 +1,104 @@
+table Clientes
+	lineageTag: a374d1e7-1547-c65d-874d-94e11574c4b7
+
+	column id_cliente
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 428f87a3-671b-7be5-0f42-40e194f2a4b8
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+	column nome
+		dataType: string
+		lineageTag: f688529d-7976-3569-d84f-adae2fdcfa98
+		summarizeBy: none
+		sourceColumn: nome
+
+	column genero
+		dataType: string
+		lineageTag: c397beed-324e-dd96-9211-2d4ff735c452
+		summarizeBy: none
+		sourceColumn: genero
+
+	column idade
+		dataType: int64
+		lineageTag: a910c5b9-544a-ee8f-972d-72b559f955ea
+		summarizeBy: none
+		sourceColumn: idade
+
+	column usa_gmail
+		dataType: int64
+		isHidden
+		lineageTag: e0148d16-caec-77ee-4e59-0dc5f87cf7fb
+		summarizeBy: none
+		sourceColumn: usa_gmail
+
+	column cidade
+		dataType: string
+		lineageTag: 7673f439-34ef-8529-6108-2274b59fc5bd
+		summarizeBy: none
+		sourceColumn: cidade
+
+	column uf
+		dataType: string
+		lineageTag: c3d6d454-de5b-b26d-b41c-0818383eb8c1
+		summarizeBy: none
+		sourceColumn: uf
+
+	column regiao
+		dataType: string
+		lineageTag: cef3fdc7-d386-ccd4-940f-a96ce49e19db
+		summarizeBy: none
+		sourceColumn: regiao
+
+	column qtd_enderecos
+		dataType: int64
+		lineageTag: a0ebcd14-01f8-7ecd-c0c3-099b039ea0cb
+		summarizeBy: none
+		sourceColumn: qtd_enderecos
+
+	column ultima_atualizacao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: cadfc6cd-0023-159c-43a4-7c284f94f166
+		summarizeBy: none
+		sourceColumn: ultima_atualizacao
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column meses_sem_atualizar
+		dataType: int64
+		lineageTag: 21d60338-4081-c6b9-c1cd-ac625aa1ecaf
+		summarizeBy: none
+		sourceColumn: meses_sem_atualizar
+
+	column situacao_cadastro
+		dataType: string
+		lineageTag: bb85ddbb-d62b-876c-feba-69ffe34f527c
+		summarizeBy: none
+		sourceColumn: situacao_cadastro
+
+	column faixa_etaria =
+			SWITCH(
+			    TRUE(),
+			    Clientes[idade] < 25, "18 a 24",
+			    Clientes[idade] < 35, "25 a 34",
+			    Clientes[idade] < 45, "35 a 44",
+			    Clientes[idade] < 55, "45 a 54",
+			    Clientes[idade] < 65, "55 a 64",
+			    "65 ou mais"
+			)
+		lineageTag: 0ee71e5b-a2a3-8322-28d0-93424be29647
+		summarizeBy: none
+
+	partition Clientes = m
+		mode: import
+		source =
+				let
+				    Arquivo = Csv.Document(File.Contents(PastaDados & "clientes.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Arquivo, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Cabecalho, {{"id_cliente", Int64.Type}, {"nome", type text}, {"genero", type text}, {"idade", Int64.Type}, {"usa_gmail", Int64.Type}, {"cidade", type text}, {"uf", type text}, {"regiao", type text}, {"qtd_enderecos", Int64.Type}, {"ultima_atualizacao", type date}, {"meses_sem_atualizar", Int64.Type}, {"situacao_cadastro", type text}}, "en-US")
+				in
+				    Tipos
+

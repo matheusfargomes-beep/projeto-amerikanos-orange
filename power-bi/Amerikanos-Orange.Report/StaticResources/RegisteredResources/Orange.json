@@ -1,0 +1,14 @@
+{
+  "name": "Orange",
+  "dataColors": [
+    "#D9480F",
+    "#1F6FA8",
+    "#23262B",
+    "#B9BDC3",
+    "#8A5A2B",
+    "#5F7A3A"
+  ],
+  "foreground": "#23262B",
+  "background": "#FFFFFF",
+  "tableAccent": "#D9480F"
+}

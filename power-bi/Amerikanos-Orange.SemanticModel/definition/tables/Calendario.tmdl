@@ -1,0 +1,49 @@
+table Calendario
+	lineageTag: 46463d35-72d3-713c-193f-e5f832044b87
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/MM/yyyy
+		lineageTag: d8e718b6-0f0c-9c7e-4bd1-62b637eacebf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Data]
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 252c8136-a42e-3c01-f7fa-37db70b7eceb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ano]
+
+	column MesNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 276fb3a2-a302-29d2-0381-bf66877ee083
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesNumero]
+
+	column Mes
+		dataType: string
+		lineageTag: 11dba5e4-e483-3732-b077-0e8329c7d639
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: MesNumero
+
+	partition Calendario = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS(
+				    CALENDAR(DATE(2025, 1, 1), MAX(Pedidos[data_pedido])),
+				    "Data", [Date],
+				    "Ano", YEAR([Date]),
+				    "MesNumero", MONTH([Date]),
+				    "Mes", FORMAT([Date], "mmm", "pt-BR")
+				)
+

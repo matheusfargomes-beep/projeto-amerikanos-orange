@@ -1,0 +1,6 @@
+/// Pasta com clientes.csv, pedidos.csv e itens.csv. Mude aqui se mover o projeto.
+expression PastaDados = "C:\amerikanos\dados\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 7b68ca65-5775-7907-c6d0-1d058781d177
+
+	annotation PBI_ResultType = Text
+

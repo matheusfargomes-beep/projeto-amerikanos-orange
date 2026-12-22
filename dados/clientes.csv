@@ -1,0 +1,701 @@
+id_cliente,nome,genero,idade,usa_gmail,cidade,uf,regiao,qtd_enderecos,ultima_atualizacao,meses_sem_atualizar,situacao_cadastro
+1,Maurício Soares Xavier,Masculino,66,1,Fortaleza,CE,Nordeste,1,2026-07-29,4,Normal
+2,Douglas Castro Pinto,Masculino,39,1,São Bernardo do Campo,SP,Sudeste,1,2026-12-08,0,Normal
+3,Alessandra Silva Almeida,Feminino,58,1,Santo André,SP,Sudeste,1,2026-12-01,0,Normal
+4,Cristiano Melo Monteiro,Masculino,33,0,Goiânia,GO,Centro-Oeste,1,2025-10-10,14,Crítico
+5,Igor Fonseca Souza,Masculino,18,1,Rio de Janeiro,RJ,Sudeste,2,2026-04-14,8,Crítico
+6,Eliane Lima Gomes,Feminino,34,1,Osasco,SP,Sudeste,2,2025-09-12,15,Crítico
+7,Regina Oliveira Lopes,Feminino,27,1,Curitiba,PR,Sul,2,2026-01-18,11,Crítico
+8,José Alves Braga,Masculino,45,0,Salvador,BA,Nordeste,4,2025-09-06,15,Crítico
+9,Paulo Carvalho Gonçalves,Masculino,41,1,Campinas,SP,Sudeste,3,2026-05-06,7,Crítico
+10,Carlos Duarte Nascimento,Masculino,59,1,Curitiba,PR,Sul,1,2026-11-11,1,Normal
+11,Caio Ferreira Andrade,Masculino,46,1,São Paulo,SP,Sudeste,2,2026-12-12,0,Normal
+12,Cláudia Braga Campos,Feminino,22,1,João Pessoa,PB,Nordeste,2,2025-09-17,15,Crítico
+13,Luciana Queiroz Vasconcelos,Feminino,22,1,Brasília,DF,Centro-Oeste,3,2025-09-22,14,Crítico
+14,Leandro Martins Siqueira,Masculino,60,0,Cuiabá,MT,Centro-Oeste,3,2026-10-03,2,Normal
+15,Elisângela Medeiros Barros,Feminino,35,0,São Paulo,SP,Sudeste,2,2026-09-06,3,Normal
+16,Daniela Ramos Lima,Prefiro não informar,41,0,Santo André,SP,Sudeste,1,2026-11-25,0,Normal
+17,Bárbara Rocha Gomes,Feminino,19,1,João Pessoa,PB,Nordeste,3,2026-10-05,2,Normal
+18,Adriano Campos Alves,Masculino,37,0,São Paulo,SP,Sudeste,2,2026-10-23,1,Normal
+19,Igor Ramos Batista,Masculino,51,1,Cuiabá,MT,Centro-Oeste,1,2025-11-13,13,Crítico
+20,Gilberto Ribeiro Lopes,Masculino,18,1,São Paulo,SP,Sudeste,1,2026-06-14,6,Normal
+21,Bianca Moura Fonseca,Feminino,35,1,Osasco,SP,Sudeste,1,2025-12-15,12,Crítico
+22,Renata Pinto Barbosa,Feminino,56,0,Porto Alegre,RS,Sul,3,2025-04-13,20,Crítico
+23,Renata Duarte Farias,Feminino,64,0,Fortaleza,CE,Nordeste,1,2026-08-14,4,Normal
+24,Diego Barbosa Braga,Masculino,31,0,Rio de Janeiro,RJ,Sudeste,1,2026-12-04,0,Normal
+25,Cíntia Machado Melo,Feminino,63,0,Brasília,DF,Centro-Oeste,3,2026-03-04,9,Crítico
+26,Rodrigo Queiroz Gonçalves,Masculino,47,0,São Bernardo do Campo,SP,Sudeste,2,2025-10-23,13,Crítico
+27,Simone Silva Magalhães,Feminino,45,0,Osasco,SP,Sudeste,1,2025-09-15,15,Crítico
+28,Raquel Siqueira Rezende,Feminino,29,1,Fortaleza,CE,Nordeste,3,2025-10-24,13,Crítico
+29,Raquel Duarte Campos,Feminino,60,0,Campinas,SP,Sudeste,1,2026-12-01,0,Normal
+30,Marcos Martins Melo,Masculino,26,1,Joinville,SC,Sul,4,2026-10-04,2,Normal
+31,Sandra Santos Campos,Feminino,18,0,Porto Alegre,RS,Sul,2,2026-05-03,7,Crítico
+32,Caio Gomes Almeida,Masculino,54,0,São Luís,MA,Nordeste,1,2026-12-06,0,Normal
+33,Jéssica Ferreira Araújo,Feminino,56,1,Joinville,SC,Sul,1,2026-12-01,0,Normal
+34,Márcia Siqueira Moreira,Feminino,27,1,Manaus,AM,Norte,1,2025-12-01,12,Crítico
+35,Lucas Siqueira Queiroz,Masculino,31,1,Santo André,SP,Sudeste,3,2026-11-29,0,Normal
+36,Carlos Batista Carvalho,Masculino,55,0,Palmas,TO,Norte,2,2026-01-27,10,Crítico
+37,Gustavo Fernandes Barros,Masculino,43,0,São Paulo,SP,Sudeste,3,2026-07-18,5,Normal
+38,Carlos Fernandes Barbosa,Masculino,30,1,Manaus,AM,Norte,3,2026-01-31,10,Crítico
+39,Luana Souza Alves,Feminino,18,1,Belo Horizonte,MG,Sudeste,2,2026-03-27,8,Crítico
+40,Otávio Gomes Nascimento,Masculino,60,1,São Paulo,SP,Sudeste,1,2026-12-16,0,Normal
+41,Lívia Castro Campos,Feminino,26,1,Salvador,BA,Nordeste,2,2025-11-25,12,Crítico
+42,Rosana Machado Freitas,Feminino,37,0,Campinas,SP,Sudeste,1,2026-10-25,1,Normal
+43,Alessandra Souza Duarte,Feminino,56,0,Recife,PE,Nordeste,2,2025-12-09,12,Crítico
+44,Marcelo Batista Lima,Masculino,37,0,Curitiba,PR,Sul,3,2026-04-11,8,Crítico
+45,Luana Gonçalves Magalhães,Feminino,57,1,Florianópolis,SC,Sul,2,2026-12-07,0,Normal
+46,Leandro Queiroz Carvalho,Masculino,64,1,Goiânia,GO,Centro-Oeste,2,2026-12-08,0,Normal
+47,Hugo Xavier Barbosa,Masculino,30,1,São Paulo,SP,Sudeste,2,2026-09-30,2,Normal
+48,Camila Xavier Campos,Feminino,34,0,Joinville,SC,Sul,2,2026-12-21,0,Normal
+49,Jéssica Pinto Moraes,Feminino,73,1,Porto Alegre,RS,Sul,2,2026-09-05,3,Normal
+50,Aline Azevedo Fernandes,Feminino,47,1,Brasília,DF,Centro-Oeste,2,2026-12-20,0,Normal
+51,Henrique Duarte Lopes,Masculino,44,1,Salvador,BA,Nordeste,1,2025-06-25,17,Crítico
+52,Gabriela Araújo Oliveira,Feminino,47,0,Feira de Santana,BA,Nordeste,1,2026-10-21,2,Normal
+53,Ana Souza Alves,Feminino,26,0,São Paulo,SP,Sudeste,6,2025-11-04,13,Crítico
+54,Cláudio Gomes Vieira,Masculino,49,1,Goiânia,GO,Centro-Oeste,1,2026-08-09,4,Normal
+55,Guilherme Soares Oliveira,Masculino,52,1,São Bernardo do Campo,SP,Sudeste,2,2026-10-15,2,Normal
+56,Marcelo Oliveira Dias,Masculino,50,0,Curitiba,PR,Sul,2,2025-10-15,14,Crítico
+57,Raquel Duarte Queiroz,Feminino,32,0,Florianópolis,SC,Sul,2,2025-05-16,19,Crítico
+58,Wesley Santana Rocha,Masculino,34,1,Belo Horizonte,MG,Sudeste,2,2026-11-29,0,Normal
+59,Sandra Magalhães Queiroz,Feminino,37,0,Santo André,SP,Sudeste,1,2026-11-27,0,Normal
+60,Vanessa Barros Oliveira,Feminino,36,1,Caxias do Sul,RS,Sul,2,2026-12-08,0,Normal
+61,Paulo Martins Borges,Masculino,23,0,Belo Horizonte,MG,Sudeste,1,2025-12-11,12,Crítico
+62,Fernando Soares Duarte,Masculino,30,1,Campinas,SP,Sudeste,2,2026-11-18,1,Normal
+63,Eduardo Fernandes Duarte,Masculino,31,1,Belo Horizonte,MG,Sudeste,1,2026-03-06,9,Crítico
+64,José Nascimento Carvalho,Prefiro não informar,18,0,Goiânia,GO,Centro-Oeste,1,2026-11-02,1,Normal
+65,Joana Carvalho Mendes,Feminino,75,0,Porto Alegre,RS,Sul,1,2026-11-11,1,Normal
+66,Fernanda Rocha Xavier,Feminino,50,1,São Bernardo do Campo,SP,Sudeste,2,2026-11-11,1,Normal
+67,Mariana Siqueira Vieira,Feminino,35,1,São Paulo,SP,Sudeste,3,2026-11-25,0,Normal
+68,Aline Batista Queiroz,Feminino,51,0,Porto Velho,RO,Norte,1,2026-01-26,10,Crítico
+69,Amanda Santana Ferreira,Feminino,37,1,Vitória,ES,Sudeste,1,2026-12-16,0,Normal
+70,Marcelo Vasconcelos Moraes,Masculino,39,0,Santo André,SP,Sudeste,1,2026-12-10,0,Normal
+71,Isabela Vieira Machado,Feminino,35,1,Uberlândia,MG,Sudeste,1,2026-05-01,7,Crítico
+72,Bianca Carvalho Dias,Feminino,33,0,São Paulo,SP,Sudeste,1,2025-09-24,14,Crítico
+73,Renata Ribeiro Cunha,Feminino,32,1,Feira de Santana,BA,Nordeste,1,2026-06-30,5,Normal
+74,Joana Pinto Nogueira,Feminino,18,1,Santo André,SP,Sudeste,1,2026-12-11,0,Normal
+75,Caio Rezende Santana,Masculino,51,0,Recife,PE,Nordeste,1,2026-10-05,2,Normal
+76,Adriano Monteiro Gomes,Masculino,22,1,Belo Horizonte,MG,Sudeste,2,2026-06-29,5,Normal
+77,Leonardo Araújo Cardoso,Prefiro não informar,47,1,Londrina,PR,Sul,2,2026-03-27,8,Crítico
+78,Michele Costa Alves,Feminino,18,0,Campo Grande,MS,Centro-Oeste,1,2026-12-21,0,Normal
+79,Simone Cunha Miranda,Feminino,55,1,Campinas,SP,Sudeste,1,2025-05-15,19,Crítico
+80,Flávia Siqueira Alves,Feminino,32,1,Fortaleza,CE,Nordeste,1,2026-05-26,6,Normal
+81,Pedro Queiroz Cardoso,Masculino,49,0,São Paulo,SP,Sudeste,2,2025-05-08,19,Crítico
+82,Gabriel Barbosa Vasconcelos,Masculino,54,0,Santo André,SP,Sudeste,1,2026-12-04,0,Normal
+83,Rogério Moura Costa,Masculino,58,1,São Paulo,SP,Sudeste,1,2026-10-25,1,Normal
+84,Joana Silva Gonçalves,Prefiro não informar,71,0,Curitiba,PR,Sul,3,2026-03-19,9,Crítico
+85,Juliana Monteiro Fonseca,Feminino,42,0,Uberlândia,MG,Sudeste,3,2026-07-20,5,Normal
+86,Rosana Ribeiro Queiroz,Feminino,44,0,Santo André,SP,Sudeste,1,2026-06-22,5,Normal
+87,Maurício Queiroz Moura,Masculino,18,1,São Bernardo do Campo,SP,Sudeste,1,2025-11-05,13,Crítico
+88,Priscila Lima Andrade,Feminino,33,1,Recife,PE,Nordeste,3,2026-11-18,1,Normal
+89,Caio Magalhães Moreira,Masculino,27,1,São Paulo,SP,Sudeste,1,2026-11-26,0,Normal
+90,Luana Oliveira Santana,Feminino,43,0,Curitiba,PR,Sul,2,2025-07-18,17,Crítico
+91,Edson Marques Santos,Masculino,45,1,Santo André,SP,Sudeste,1,2026-08-13,4,Normal
+92,Rafael Neves Ferreira,Masculino,45,1,Porto Alegre,RS,Sul,1,2026-06-02,6,Normal
+93,Ana Neves Teixeira,Feminino,39,0,São Paulo,SP,Sudeste,3,2026-11-12,1,Normal
+94,Karina Castro Neves,Feminino,70,1,São Paulo,SP,Sudeste,3,2026-12-13,0,Normal
+95,Daniel Moreira Marques,Masculino,42,0,Porto Alegre,RS,Sul,4,2025-03-28,20,Crítico
+96,Carla Barros Martins,Feminino,28,1,Joinville,SC,Sul,1,2026-09-08,3,Normal
+97,Solange Xavier Miranda,Feminino,40,0,Joinville,SC,Sul,2,2026-05-10,7,Crítico
+98,Eduardo Costa Martins,Masculino,41,0,Osasco,SP,Sudeste,3,2026-08-12,4,Normal
+99,Rosana Vasconcelos Castro,Feminino,42,1,Curitiba,PR,Sul,1,2026-10-27,1,Normal
+100,Márcia Araújo Moreira,Feminino,26,1,Santo André,SP,Sudeste,1,2026-11-04,1,Normal
+101,Eliane Rodrigues Silva,Feminino,24,1,Maceió,AL,Nordeste,3,2026-12-19,0,Normal
+102,Juliana Duarte Queiroz,Feminino,18,0,Belo Horizonte,MG,Sudeste,2,2026-08-20,4,Normal
+103,Renata Gomes Marques,Feminino,28,1,Curitiba,PR,Sul,2,2026-05-25,6,Normal
+104,Cristiano Magalhães Martins,Masculino,69,0,Recife,PE,Nordeste,1,2025-06-21,18,Crítico
+105,Elisângela Rodrigues Silva,Feminino,36,0,Rio de Janeiro,RJ,Sudeste,3,2026-12-06,0,Normal
+106,Davi Ribeiro Melo,Masculino,44,1,Brasília,DF,Centro-Oeste,1,2026-08-03,4,Normal
+107,Larissa Silva Freitas,Feminino,59,0,Campo Grande,MS,Centro-Oeste,1,2025-10-28,13,Crítico
+108,Fernanda Ramos Martins,Feminino,48,1,Florianópolis,SC,Sul,1,2026-12-11,0,Normal
+109,Guilherme Mendes Martins,Masculino,18,1,Uberlândia,MG,Sudeste,1,2025-07-25,16,Crítico
+110,Edson Silva Farias,Masculino,22,1,São Paulo,SP,Sudeste,3,2026-07-12,5,Normal
+111,Ana Nascimento Farias,Feminino,40,1,São Paulo,SP,Sudeste,2,2026-07-12,5,Normal
+112,Caio Marques Correia,Masculino,56,0,Santo André,SP,Sudeste,3,2026-03-24,8,Crítico
+113,Sandra Marques Pereira,Feminino,52,1,São Paulo,SP,Sudeste,1,2025-06-11,18,Crítico
+114,Larissa Freitas Souza,Feminino,59,1,São Paulo,SP,Sudeste,2,2025-09-06,15,Crítico
+115,Jorge Cardoso Rocha,Masculino,50,0,São Paulo,SP,Sudeste,2,2026-04-30,7,Crítico
+116,Camila Melo Vieira,Feminino,35,1,Salvador,BA,Nordeste,1,2025-12-18,12,Crítico
+117,Cristiane Cunha Medeiros,Feminino,38,1,Manaus,AM,Norte,1,2025-06-10,18,Crítico
+118,Mariana Xavier Teixeira,Feminino,69,1,Ribeirão Preto,SP,Sudeste,2,2025-08-01,16,Crítico
+119,Cláudia Oliveira Farias,Feminino,44,1,Brasília,DF,Centro-Oeste,1,2026-09-26,2,Normal
+120,Anderson Cunha Farias,Masculino,40,1,Santo André,SP,Sudeste,2,2026-12-20,0,Normal
+121,Gabriela Gonçalves Lima,Feminino,37,0,Salvador,BA,Nordeste,1,2026-04-13,8,Crítico
+122,Viviane Queiroz Silva,Prefiro não informar,53,1,Campinas,SP,Sudeste,1,2025-04-25,19,Crítico
+123,Roberto Duarte Carvalho,Masculino,61,0,Osasco,SP,Sudeste,1,2026-10-01,2,Normal
+124,Ricardo Freitas Pereira,Prefiro não informar,58,1,Fortaleza,CE,Nordeste,1,2026-11-14,1,Normal
+125,Karina Nascimento Rocha,Feminino,18,1,Rio de Janeiro,RJ,Sudeste,1,2026-12-06,0,Normal
+126,Cláudia Dias Xavier,Feminino,40,0,Santo André,SP,Sudeste,2,2025-08-02,16,Crítico
+127,Ricardo Fonseca Santana,Outro,36,1,Rio de Janeiro,RJ,Sudeste,1,2026-07-30,4,Normal
+128,Renato Miranda Xavier,Masculino,44,1,São Bernardo do Campo,SP,Sudeste,1,2026-11-26,0,Normal
+129,André Correia Farias,Masculino,56,1,Vitória,ES,Sudeste,1,2025-09-11,15,Crítico
+130,Vinícius Marques Fernandes,Outro,38,1,São Bernardo do Campo,SP,Sudeste,3,2025-06-28,17,Crítico
+131,Guilherme Correia Lopes,Masculino,38,1,Rio de Janeiro,RJ,Sudeste,1,2026-01-03,11,Crítico
+132,Sônia Cunha Teixeira,Feminino,53,1,Uberlândia,MG,Sudeste,2,2026-04-21,8,Crítico
+133,Murilo Castro Rezende,Masculino,32,1,Recife,PE,Nordeste,1,2026-03-15,9,Crítico
+134,Natália Ribeiro Castro,Feminino,36,0,Osasco,SP,Sudeste,5,2026-07-09,5,Normal
+135,Nelson Nogueira Lima,Masculino,59,0,Fortaleza,CE,Nordeste,1,2026-07-31,4,Normal
+136,Douglas Azevedo Marques,Masculino,38,1,Porto Alegre,RS,Sul,3,2025-06-26,17,Crítico
+137,Michele Nunes Soares,Feminino,63,0,Santo André,SP,Sudeste,1,2026-03-11,9,Crítico
+138,Letícia Araújo Mendes,Feminino,52,0,Porto Alegre,RS,Sul,2,2026-12-21,0,Normal
+139,Sérgio Neves Correia,Masculino,61,1,São Paulo,SP,Sudeste,2,2025-04-23,19,Crítico
+140,Aline Queiroz Santana,Feminino,25,0,Rio de Janeiro,RJ,Sudeste,1,2026-07-02,5,Normal
+141,Solange Ferreira Duarte,Feminino,84,1,Recife,PE,Nordeste,1,2026-11-24,0,Normal
+142,Jéssica Moura Moura,Feminino,44,1,Osasco,SP,Sudeste,2,2025-12-15,12,Crítico
+143,Bruna Miranda Oliveira,Feminino,50,0,Rio de Janeiro,RJ,Sudeste,1,2026-11-02,1,Normal
+144,Fernanda Carvalho Azevedo,Feminino,61,1,Porto Alegre,RS,Sul,2,2026-12-01,0,Normal
+145,Diego Siqueira Teixeira,Masculino,37,0,Fortaleza,CE,Nordeste,2,2026-05-09,7,Crítico
+146,Marta Araújo Rezende,Feminino,55,1,São Paulo,SP,Sudeste,2,2026-07-02,5,Normal
+147,Helena Moura Lima,Feminino,57,1,Brasília,DF,Centro-Oeste,2,2026-11-08,1,Normal
+148,Elisângela Borges Rodrigues,Feminino,51,1,Goiânia,GO,Centro-Oeste,1,2025-12-19,12,Crítico
+149,Regina Dias Cunha,Feminino,49,1,Rio de Janeiro,RJ,Sudeste,1,2025-06-12,18,Crítico
+150,Antônio Costa Castro,Masculino,36,0,São Paulo,SP,Sudeste,2,2026-12-17,0,Normal
+151,Leandro Rezende Batista,Masculino,28,1,Curitiba,PR,Sul,2,2026-01-03,11,Crítico
+152,Isabela Azevedo Campos,Feminino,51,1,São Paulo,SP,Sudeste,1,2025-11-27,12,Crítico
+153,Adriano Vieira Farias,Masculino,18,1,Belo Horizonte,MG,Sudeste,1,2026-05-24,6,Normal
+154,Vera Rodrigues Vieira,Feminino,72,0,Manaus,AM,Norte,3,2026-11-13,1,Normal
+155,Antônio Ramos Gonçalves,Masculino,44,1,São Bernardo do Campo,SP,Sudeste,1,2026-12-20,0,Normal
+156,Bruna Nascimento Rezende,Feminino,51,1,São Paulo,SP,Sudeste,1,2025-11-08,13,Crítico
+157,Jorge Vieira Almeida,Masculino,49,0,Cuiabá,MT,Centro-Oeste,1,2025-09-12,15,Crítico
+158,Eduardo Farias Ribeiro,Masculino,58,1,Curitiba,PR,Sul,3,2026-05-18,7,Crítico
+159,Renato Almeida Lima,Outro,23,1,Natal,RN,Nordeste,1,2026-05-01,7,Crítico
+160,Fernanda Azevedo Nunes,Feminino,69,0,Fortaleza,CE,Nordeste,1,2026-02-07,10,Crítico
+161,Amanda Braga Oliveira,Feminino,51,1,Recife,PE,Nordeste,2,2026-06-26,5,Normal
+162,Adriano Monteiro Rocha,Masculino,53,0,Santos,SP,Sudeste,2,2026-11-25,0,Normal
+163,Lucas Rocha Martins,Masculino,38,1,São Paulo,SP,Sudeste,3,2025-05-24,18,Crítico
+164,Alessandra Mendes Lima,Feminino,35,1,Florianópolis,SC,Sul,2,2025-12-06,12,Crítico
+165,Paulo Almeida Alves,Masculino,60,0,Santo André,SP,Sudeste,2,2026-10-23,1,Normal
+166,Sônia Ferreira Pereira,Feminino,26,1,Salvador,BA,Nordeste,2,2026-12-11,0,Normal
+167,Bianca Freitas Ramos,Feminino,48,0,Salvador,BA,Nordeste,1,2025-06-28,17,Crítico
+168,José Dias Barbosa,Masculino,47,0,Vitória,ES,Sudeste,2,2026-11-24,0,Normal
+169,Douglas Duarte Moura,Masculino,20,1,Caxias do Sul,RS,Sul,2,2026-11-07,1,Normal
+170,Débora Lima Vieira,Feminino,26,0,Curitiba,PR,Sul,2,2026-10-20,2,Normal
+171,Fábio Martins Rezende,Masculino,41,1,São Paulo,SP,Sudeste,1,2026-11-16,1,Normal
+172,Adriana Barbosa Moura,Feminino,25,1,São Paulo,SP,Sudeste,2,2025-06-16,18,Crítico
+173,Fernando Machado Costa,Masculino,18,1,São Paulo,SP,Sudeste,2,2026-09-23,2,Normal
+174,Gustavo Nogueira Costa,Masculino,42,1,Belo Horizonte,MG,Sudeste,2,2026-05-22,6,Normal
+175,Letícia Ramos Santos,Feminino,64,0,Osasco,SP,Sudeste,1,2025-04-20,20,Crítico
+176,Amanda Pinto Oliveira,Feminino,18,1,Campinas,SP,Sudeste,1,2025-11-26,12,Crítico
+177,Priscila Ribeiro Pereira,Prefiro não informar,25,0,São Paulo,SP,Sudeste,2,2026-06-07,6,Normal
+178,Karina Dias Rocha,Feminino,49,1,Campinas,SP,Sudeste,2,2025-11-05,13,Crítico
+179,Leandro Fonseca Siqueira,Masculino,32,1,Londrina,PR,Sul,2,2025-04-13,20,Crítico
+180,Isabela Rodrigues Ribeiro,Feminino,63,0,Belo Horizonte,MG,Sudeste,2,2026-12-18,0,Normal
+181,Paulo Barros Nogueira,Masculino,35,0,São Bernardo do Campo,SP,Sudeste,2,2026-12-17,0,Normal
+182,Paulo Lima Duarte,Masculino,41,1,Fortaleza,CE,Nordeste,1,2026-06-01,6,Normal
+183,Cláudia Carvalho Nunes,Prefiro não informar,50,0,Recife,PE,Nordeste,2,2026-11-05,1,Normal
+184,Beatriz Mendes Alves,Feminino,56,1,Rio de Janeiro,RJ,Sudeste,1,2026-09-29,2,Normal
+185,Bárbara Vasconcelos Ferreira,Feminino,61,0,Goiânia,GO,Centro-Oeste,2,2026-02-11,10,Crítico
+186,Andreia Machado Azevedo,Feminino,39,0,São Bernardo do Campo,SP,Sudeste,1,2026-05-08,7,Crítico
+187,Letícia Freitas Vieira,Feminino,18,1,Curitiba,PR,Sul,4,2026-12-20,0,Normal
+188,Leandro Magalhães Neves,Outro,26,1,Goiânia,GO,Centro-Oeste,1,2025-12-22,11,Crítico
+189,Pedro Cardoso Barros,Masculino,32,1,Santo André,SP,Sudeste,2,2026-06-22,5,Normal
+190,Joana Miranda Magalhães,Feminino,44,0,São Luís,MA,Nordeste,1,2026-12-20,0,Normal
+191,Jorge Martins Fernandes,Masculino,29,1,Belo Horizonte,MG,Sudeste,1,2026-12-05,0,Normal
+192,Alan Correia Vieira,Masculino,39,1,São Bernardo do Campo,SP,Sudeste,1,2026-03-14,9,Crítico
+193,Solange Marques Siqueira,Prefiro não informar,32,0,Belo Horizonte,MG,Sudeste,3,2026-12-13,0,Normal
+194,Débora Ribeiro Magalhães,Feminino,30,0,São Paulo,SP,Sudeste,3,2026-05-16,7,Crítico
+195,Solange Monteiro Melo,Feminino,18,1,São Paulo,SP,Sudeste,1,2026-02-21,10,Crítico
+196,Alessandra Vieira Neves,Feminino,57,1,Florianópolis,SC,Sul,2,2026-12-12,0,Normal
+197,Viviane Miranda Souza,Feminino,36,1,Santo André,SP,Sudeste,1,2026-11-25,0,Normal
+198,Francisco Fernandes Costa,Masculino,34,0,Fortaleza,CE,Nordeste,1,2026-12-09,0,Normal
+199,Marta Carvalho Alves,Feminino,29,0,Osasco,SP,Sudeste,1,2026-12-09,0,Normal
+200,Renata Freitas Cunha,Feminino,26,0,Joinville,SC,Sul,4,2026-05-16,7,Crítico
+201,Raquel Dias Vieira,Feminino,43,1,Fortaleza,CE,Nordeste,2,2026-10-01,2,Normal
+202,Sérgio Santana Araújo,Masculino,58,0,Rio de Janeiro,RJ,Sudeste,2,2026-08-30,3,Normal
+203,Diego Rezende Vieira,Prefiro não informar,33,1,Caxias do Sul,RS,Sul,1,2026-09-06,3,Normal
+204,Cláudia Vasconcelos Duarte,Feminino,32,1,Campinas,SP,Sudeste,1,2026-07-30,4,Normal
+205,Leandro Braga Ferreira,Masculino,38,1,Belém,PA,Norte,2,2025-03-22,20,Crítico
+206,Edson Costa Duarte,Masculino,59,0,São Paulo,SP,Sudeste,1,2026-08-29,3,Normal
+207,Diego Batista Fonseca,Masculino,27,1,Campinas,SP,Sudeste,1,2026-11-20,1,Normal
+208,Nelson Vieira Azevedo,Masculino,27,1,Porto Alegre,RS,Sul,1,2026-09-27,2,Normal
+209,Paulo Rodrigues Batista,Masculino,22,1,Belo Horizonte,MG,Sudeste,1,2026-07-22,5,Normal
+210,Marta Ferreira Barbosa,Feminino,59,1,Uberlândia,MG,Sudeste,2,2026-11-17,1,Normal
+211,Juliana Medeiros Gonçalves,Feminino,18,1,Vitória,ES,Sudeste,2,2026-02-14,10,Crítico
+212,Bianca Castro Ferreira,Feminino,20,1,São Paulo,SP,Sudeste,1,2026-11-28,0,Normal
+213,Ricardo Souza Correia,Masculino,33,0,São Paulo,SP,Sudeste,1,2025-09-01,15,Crítico
+214,Aline Silva Andrade,Feminino,50,0,Curitiba,PR,Sul,2,2026-09-15,3,Normal
+215,Felipe Martins Xavier,Masculino,74,0,Joinville,SC,Sul,1,2026-04-15,8,Crítico
+216,Fabiana Azevedo Medeiros,Feminino,71,0,São Paulo,SP,Sudeste,1,2025-07-15,17,Crítico
+217,Raquel Castro Fernandes,Feminino,46,0,São Paulo,SP,Sudeste,1,2026-12-06,0,Normal
+218,Jéssica Castro Campos,Feminino,48,1,Palmas,TO,Norte,1,2025-05-21,19,Crítico
+219,Priscila Barros Correia,Feminino,32,0,Rio de Janeiro,RJ,Sudeste,1,2026-11-09,1,Normal
+220,Luiz Gomes Campos,Masculino,57,0,Goiânia,GO,Centro-Oeste,1,2025-11-08,13,Crítico
+221,Otávio Dias Moura,Masculino,35,1,Belo Horizonte,MG,Sudeste,1,2026-11-25,0,Normal
+222,Lívia Pinto Braga,Feminino,50,0,Brasília,DF,Centro-Oeste,2,2026-09-01,3,Normal
+223,Marcos Queiroz Duarte,Masculino,36,1,São Paulo,SP,Sudeste,1,2025-04-19,20,Crítico
+224,Aline Borges Moreira,Feminino,41,0,Belo Horizonte,MG,Sudeste,1,2026-03-27,8,Crítico
+225,Gilberto Santos Nascimento,Masculino,63,1,Joinville,SC,Sul,1,2026-11-16,1,Normal
+226,Larissa Moreira Silva,Feminino,48,1,Santo André,SP,Sudeste,2,2026-01-07,11,Crítico
+227,Rafael Farias Correia,Masculino,54,1,São Bernardo do Campo,SP,Sudeste,4,2026-12-19,0,Normal
+228,Felipe Soares Nascimento,Masculino,34,0,Campinas,SP,Sudeste,1,2025-03-27,20,Crítico
+229,Alessandra Siqueira Rezende,Feminino,22,1,Londrina,PR,Sul,2,2026-11-21,1,Normal
+230,Márcio Fernandes Xavier,Masculino,33,0,Recife,PE,Nordeste,1,2026-11-20,1,Normal
+231,Leonardo Monteiro Batista,Prefiro não informar,23,0,Belo Horizonte,MG,Sudeste,1,2025-07-07,17,Crítico
+232,Daniela Marques Gomes,Feminino,56,1,Rio de Janeiro,RJ,Sudeste,1,2026-08-30,3,Normal
+233,Eliane Vasconcelos Gomes,Feminino,45,0,Uberlândia,MG,Sudeste,1,2026-04-22,7,Crítico
+234,Alessandra Braga Costa,Feminino,51,0,Santo André,SP,Sudeste,1,2025-09-27,14,Crítico
+235,Nelson Barros Nunes,Masculino,36,1,Santo André,SP,Sudeste,2,2026-08-08,4,Normal
+236,Rodrigo Rodrigues Duarte,Masculino,39,0,Belo Horizonte,MG,Sudeste,5,2026-05-20,7,Crítico
+237,Maurício Pereira Costa,Masculino,48,1,São Paulo,SP,Sudeste,1,2025-04-28,19,Crítico
+238,Gisele Araújo Neves,Feminino,55,0,São Bernardo do Campo,SP,Sudeste,2,2026-07-08,5,Normal
+239,Camila Vieira Azevedo,Feminino,50,1,Campinas,SP,Sudeste,3,2026-12-03,0,Normal
+240,Juliana Correia Santos,Feminino,49,0,Rio de Janeiro,RJ,Sudeste,3,2025-09-23,14,Crítico
+241,Aline Correia Silva,Prefiro não informar,40,1,Natal,RN,Nordeste,1,2026-04-18,8,Crítico
+242,Gisele Castro Correia,Feminino,32,1,Rio de Janeiro,RJ,Sudeste,3,2025-08-15,16,Crítico
+243,Cíntia Barros Moura,Feminino,48,0,Campinas,SP,Sudeste,2,2025-11-07,13,Crítico
+244,Raquel Machado Xavier,Feminino,61,1,Caxias do Sul,RS,Sul,2,2025-03-24,20,Crítico
+245,Helena Castro Araújo,Feminino,58,1,Recife,PE,Nordeste,2,2026-12-17,0,Normal
+246,Débora Siqueira Vasconcelos,Feminino,70,1,São Paulo,SP,Sudeste,1,2026-03-01,9,Crítico
+247,Isabela Cardoso Teixeira,Feminino,39,1,Niterói,RJ,Sudeste,1,2026-09-13,3,Normal
+248,Murilo Duarte Miranda,Masculino,23,1,São Paulo,SP,Sudeste,1,2025-12-20,12,Crítico
+249,Eliane Siqueira Gomes,Feminino,50,0,Feira de Santana,BA,Nordeste,2,2026-08-22,3,Normal
+250,Hugo Rodrigues Monteiro,Masculino,21,1,Brasília,DF,Centro-Oeste,4,2026-04-23,7,Crítico
+251,Daniela Andrade Teixeira,Feminino,57,1,Vitória,ES,Sudeste,1,2025-10-02,14,Crítico
+252,Luiz Rodrigues Andrade,Masculino,27,0,Campinas,SP,Sudeste,1,2026-04-15,8,Crítico
+253,Murilo Moreira Fonseca,Masculino,18,1,São Paulo,SP,Sudeste,2,2025-11-28,12,Crítico
+254,Maurício Pinto Pereira,Masculino,38,1,Florianópolis,SC,Sul,1,2026-07-25,4,Normal
+255,Joana Vasconcelos Carvalho,Feminino,68,1,Recife,PE,Nordeste,1,2026-10-30,1,Normal
+256,Jéssica Pereira Lopes,Feminino,26,0,Porto Alegre,RS,Sul,1,2026-12-13,0,Normal
+257,Letícia Barros Rezende,Feminino,18,1,Maceió,AL,Nordeste,1,2025-08-11,16,Crítico
+258,Paulo Dias Duarte,Prefiro não informar,37,1,Recife,PE,Nordeste,2,2025-11-17,13,Crítico
+259,Renato Neves Farias,Masculino,26,1,Niterói,RJ,Sudeste,4,2026-12-20,0,Normal
+260,Aline Lima Queiroz,Feminino,37,1,Recife,PE,Nordeste,1,2026-12-21,0,Normal
+261,Igor Moreira Alves,Masculino,41,1,São Bernardo do Campo,SP,Sudeste,2,2026-11-23,0,Normal
+262,Adriano Rodrigues Nogueira,Masculino,22,0,Salvador,BA,Nordeste,3,2025-06-07,18,Crítico
+263,Bárbara Mendes Correia,Feminino,51,0,São Paulo,SP,Sudeste,4,2026-10-30,1,Normal
+264,Renata Rodrigues Rodrigues,Feminino,49,1,Curitiba,PR,Sul,3,2026-08-13,4,Normal
+265,Márcio Machado Braga,Masculino,45,0,Recife,PE,Nordeste,1,2026-11-13,1,Normal
+266,Carla Magalhães Correia,Feminino,34,1,Salvador,BA,Nordeste,3,2026-08-31,3,Normal
+267,Viviane Rodrigues Borges,Feminino,50,1,Recife,PE,Nordeste,2,2026-11-02,1,Normal
+268,Edson Rezende Monteiro,Masculino,19,1,Osasco,SP,Sudeste,1,2025-06-03,18,Crítico
+269,Sandra Melo Soares,Feminino,43,1,Curitiba,PR,Sul,3,2026-02-25,9,Crítico
+270,Luana Lima Teixeira,Feminino,50,0,Recife,PE,Nordeste,3,2026-12-19,0,Normal
+271,Bruna Nunes Rocha,Feminino,74,0,Porto Alegre,RS,Sul,1,2025-09-14,15,Crítico
+272,Isabela Ferreira Neves,Feminino,59,1,Santos,SP,Sudeste,1,2025-03-27,20,Crítico
+273,Amanda Miranda Nogueira,Feminino,31,1,São Paulo,SP,Sudeste,1,2026-05-23,6,Normal
+274,Wagner Marques Pereira,Masculino,57,1,Fortaleza,CE,Nordeste,1,2026-09-24,2,Normal
+275,Flávia Campos Moreira,Feminino,41,1,Natal,RN,Nordeste,2,2025-04-27,19,Crítico
+276,Felipe Nunes Machado,Masculino,32,1,Manaus,AM,Norte,1,2026-11-16,1,Normal
+277,Vera Medeiros Ramos,Feminino,51,0,Natal,RN,Nordeste,1,2025-12-06,12,Crítico
+278,Antônio Vieira Monteiro,Masculino,37,1,Fortaleza,CE,Nordeste,2,2026-03-08,9,Crítico
+279,Sandra Moraes Ribeiro,Feminino,70,1,Recife,PE,Nordeste,1,2026-10-16,2,Normal
+280,Bruno Almeida Borges,Masculino,42,1,Fortaleza,CE,Nordeste,2,2026-10-09,2,Normal
+281,Andreia Costa Gomes,Feminino,42,0,Belo Horizonte,MG,Sudeste,2,2025-11-19,13,Crítico
+282,Henrique Vasconcelos Moraes,Masculino,18,1,São Paulo,SP,Sudeste,2,2026-12-21,0,Normal
+283,Cláudia Magalhães Lima,Feminino,48,1,Rio de Janeiro,RJ,Sudeste,1,2026-10-04,2,Normal
+284,Beatriz Freitas Lima,Feminino,40,1,São Paulo,SP,Sudeste,1,2026-12-21,0,Normal
+285,Gustavo Castro Mendes,Masculino,62,0,Belo Horizonte,MG,Sudeste,3,2026-01-27,10,Crítico
+286,Gabriela Farias Nunes,Feminino,56,1,Campinas,SP,Sudeste,1,2026-12-03,0,Normal
+287,Márcia Moraes Barbosa,Feminino,34,1,São Paulo,SP,Sudeste,3,2026-12-09,0,Normal
+288,Regina Xavier Marques,Feminino,51,1,Rio de Janeiro,RJ,Sudeste,3,2025-04-14,20,Crítico
+289,Elisângela Medeiros Almeida,Feminino,60,0,Santo André,SP,Sudeste,3,2026-11-30,0,Normal
+290,Rosana Campos Alves,Feminino,50,1,São Bernardo do Campo,SP,Sudeste,3,2026-02-16,10,Crítico
+291,Aline Dias Dias,Feminino,50,0,São Paulo,SP,Sudeste,1,2026-03-30,8,Crítico
+292,Vanessa Almeida Neves,Feminino,46,0,Brasília,DF,Centro-Oeste,1,2025-09-04,15,Crítico
+293,Fabiana Moreira Martins,Feminino,64,1,Porto Alegre,RS,Sul,1,2026-06-13,6,Normal
+294,Eduardo Moraes Gonçalves,Masculino,71,1,Santo André,SP,Sudeste,1,2026-12-03,0,Normal
+295,Simone Teixeira Soares,Feminino,47,1,Osasco,SP,Sudeste,2,2025-10-25,13,Crítico
+296,Caio Vasconcelos Medeiros,Masculino,48,0,Rio de Janeiro,RJ,Sudeste,2,2026-11-26,0,Normal
+297,Fernanda Nunes Alves,Feminino,50,0,João Pessoa,PB,Nordeste,2,2026-09-23,2,Normal
+298,Gisele Marques Carvalho,Feminino,20,0,Fortaleza,CE,Nordeste,1,2026-09-05,3,Normal
+299,Márcio Cardoso Moraes,Masculino,40,0,São Paulo,SP,Sudeste,2,2026-12-05,0,Normal
+300,Beatriz Araújo Cunha,Feminino,54,0,São Paulo,SP,Sudeste,3,2025-04-07,20,Crítico
+301,Débora Costa Melo,Feminino,41,1,Recife,PE,Nordeste,1,2025-05-19,19,Crítico
+302,Flávia Rocha Braga,Feminino,25,1,Rio de Janeiro,RJ,Sudeste,2,2026-12-08,0,Normal
+303,Luana Moura Lima,Feminino,38,1,Fortaleza,CE,Nordeste,1,2025-10-23,13,Crítico
+304,Michele Campos Santana,Feminino,18,0,Rio de Janeiro,RJ,Sudeste,3,2026-12-20,0,Normal
+305,Cláudio Magalhães Santana,Masculino,38,1,Fortaleza,CE,Nordeste,3,2026-12-19,0,Normal
+306,Raquel Santos Moura,Feminino,38,1,Salvador,BA,Nordeste,2,2026-12-01,0,Normal
+307,Daniela Borges Gomes,Outro,31,1,Osasco,SP,Sudeste,2,2025-08-25,15,Crítico
+308,João Castro Ribeiro,Masculino,26,0,Osasco,SP,Sudeste,1,2025-05-27,18,Crítico
+309,Roberto Siqueira Batista,Masculino,57,1,Brasília,DF,Centro-Oeste,2,2026-11-04,1,Normal
+310,Douglas Teixeira Barbosa,Masculino,40,1,Florianópolis,SC,Sul,1,2025-11-20,13,Crítico
+311,Paulo Farias Moraes,Masculino,58,1,Goiânia,GO,Centro-Oeste,3,2026-08-04,4,Normal
+312,Andreia Rocha Castro,Feminino,38,1,Rio de Janeiro,RJ,Sudeste,1,2025-10-06,14,Crítico
+313,Isabela Miranda Batista,Feminino,40,0,Campinas,SP,Sudeste,1,2026-09-19,3,Normal
+314,Paulo Alves Fernandes,Masculino,62,0,Vitória,ES,Sudeste,3,2026-12-21,0,Normal
+315,Carolina Siqueira Farias,Feminino,35,0,Salvador,BA,Nordeste,1,2025-09-17,15,Crítico
+316,Flávia Fernandes Martins,Feminino,64,1,Florianópolis,SC,Sul,1,2026-06-24,5,Normal
+317,Thiago Barbosa Farias,Masculino,26,0,Salvador,BA,Nordeste,1,2026-05-21,7,Crítico
+318,Otávio Siqueira Medeiros,Masculino,28,0,São Bernardo do Campo,SP,Sudeste,2,2026-09-28,2,Normal
+319,Gustavo Nascimento Melo,Masculino,35,0,São Paulo,SP,Sudeste,1,2026-11-04,1,Normal
+320,Francisco Braga Moura,Masculino,18,1,Curitiba,PR,Sul,1,2026-06-13,6,Normal
+321,Joana Gomes Rezende,Feminino,39,1,São Paulo,SP,Sudeste,3,2025-05-13,19,Crítico
+322,César Rezende Carvalho,Masculino,59,1,Rio de Janeiro,RJ,Sudeste,1,2026-12-14,0,Normal
+323,Murilo Ferreira Borges,Masculino,23,1,Rio de Janeiro,RJ,Sudeste,1,2025-09-19,15,Crítico
+324,Daniel Oliveira Carvalho,Masculino,31,0,São Paulo,SP,Sudeste,1,2025-09-21,15,Crítico
+325,Alessandra Andrade Almeida,Feminino,55,0,Belo Horizonte,MG,Sudeste,3,2026-05-19,7,Crítico
+326,Fernanda Miranda Rodrigues,Feminino,35,1,João Pessoa,PB,Nordeste,2,2026-02-27,9,Crítico
+327,Wagner Moreira Machado,Masculino,77,1,Fortaleza,CE,Nordeste,1,2025-04-06,20,Crítico
+328,Ana Ramos Teixeira,Feminino,58,1,João Pessoa,PB,Nordeste,2,2025-06-11,18,Crítico
+329,Priscila Neves Soares,Feminino,48,1,Vitória,ES,Sudeste,2,2026-09-16,3,Normal
+330,Letícia Xavier Souza,Feminino,27,1,Vitória,ES,Sudeste,1,2026-09-09,3,Normal
+331,Michele Rezende Martins,Feminino,39,1,Rio de Janeiro,RJ,Sudeste,1,2026-12-19,0,Normal
+332,Mariana Braga Lopes,Feminino,42,0,Belo Horizonte,MG,Sudeste,2,2026-09-18,3,Normal
+333,Felipe Fonseca Santana,Masculino,36,0,Feira de Santana,BA,Nordeste,2,2026-09-16,3,Normal
+334,Helena Queiroz Monteiro,Feminino,45,0,São Paulo,SP,Sudeste,1,2026-12-18,0,Normal
+335,Alessandra Nunes Araújo,Feminino,39,0,Natal,RN,Nordeste,2,2026-11-21,1,Normal
+336,Thiago Nascimento Batista,Masculino,34,1,Curitiba,PR,Sul,2,2026-07-03,5,Normal
+337,Bárbara Almeida Queiroz,Feminino,40,0,Natal,RN,Nordeste,1,2026-02-13,10,Crítico
+338,Lívia Rocha Alves,Feminino,44,0,Salvador,BA,Nordeste,2,2026-02-04,10,Crítico
+339,Mariana Rocha Pereira,Feminino,55,0,Santos,SP,Sudeste,2,2026-03-26,8,Crítico
+340,Fernando Nunes Ribeiro,Masculino,22,0,Salvador,BA,Nordeste,1,2026-12-10,0,Normal
+341,Pedro Lima Monteiro,Masculino,34,1,São Paulo,SP,Sudeste,3,2026-08-09,4,Normal
+342,Luana Vieira Xavier,Feminino,18,1,Recife,PE,Nordeste,2,2026-01-10,11,Crítico
+343,Caio Vasconcelos Gomes,Outro,58,1,São Paulo,SP,Sudeste,3,2026-01-01,11,Crítico
+344,Roberto Correia Alves,Masculino,59,0,Curitiba,PR,Sul,2,2026-12-16,0,Normal
+345,Gilberto Cardoso Carvalho,Masculino,51,1,São Paulo,SP,Sudeste,4,2026-12-20,0,Normal
+346,Juliana Medeiros Silva,Prefiro não informar,33,1,São Bernardo do Campo,SP,Sudeste,3,2026-06-15,6,Normal
+347,Alan Gomes Freitas,Masculino,42,1,Uberlândia,MG,Sudeste,2,2026-05-29,6,Normal
+348,Ricardo Pereira Lima,Masculino,24,1,São Paulo,SP,Sudeste,2,2026-11-11,1,Normal
+349,Cláudia Monteiro Martins,Feminino,34,1,Santo André,SP,Sudeste,1,2025-11-25,12,Crítico
+350,Michele Correia Martins,Feminino,34,0,Campo Grande,MS,Centro-Oeste,3,2026-11-29,0,Normal
+351,Rodrigo Barros Fernandes,Masculino,37,1,Fortaleza,CE,Nordeste,3,2025-09-02,15,Crítico
+352,Márcia Ribeiro Alves,Feminino,46,0,Salvador,BA,Nordeste,1,2025-07-01,17,Crítico
+353,Carla Rocha Machado,Feminino,44,0,Niterói,RJ,Sudeste,2,2025-11-22,13,Crítico
+354,Rodrigo Azevedo Oliveira,Masculino,50,1,São Paulo,SP,Sudeste,3,2026-10-04,2,Normal
+355,Leonardo Soares Castro,Masculino,23,1,Salvador,BA,Nordeste,2,2026-12-21,0,Normal
+356,Sandra Alves Rodrigues,Feminino,73,0,São Paulo,SP,Sudeste,3,2026-01-20,11,Crítico
+357,Bruno Ferreira Lima,Masculino,42,1,Santo André,SP,Sudeste,2,2026-12-02,0,Normal
+358,Cristiane Oliveira Azevedo,Outro,61,0,Uberlândia,MG,Sudeste,1,2026-07-16,5,Normal
+359,Felipe Castro Mendes,Masculino,33,0,Santos,SP,Sudeste,1,2026-09-22,2,Normal
+360,Marcos Rodrigues Melo,Masculino,83,1,Santo André,SP,Sudeste,3,2026-09-06,3,Normal
+361,Bruno Moraes Nascimento,Masculino,40,1,Palmas,TO,Norte,3,2025-08-06,16,Crítico
+362,Lucas Duarte Campos,Masculino,36,1,Curitiba,PR,Sul,2,2026-07-13,5,Normal
+363,Luana Siqueira Ramos,Feminino,34,1,Recife,PE,Nordeste,2,2026-08-27,3,Normal
+364,Amanda Borges Souza,Feminino,54,1,Campinas,SP,Sudeste,1,2026-10-29,1,Normal
+365,Mateus Silva Cardoso,Masculino,59,1,São Paulo,SP,Sudeste,2,2025-05-07,19,Crítico
+366,Ana Ferreira Almeida,Feminino,38,1,Fortaleza,CE,Nordeste,2,2025-07-20,17,Crítico
+367,João Borges Neves,Masculino,42,1,Campo Grande,MS,Centro-Oeste,2,2026-09-26,2,Normal
+368,Amanda Melo Mendes,Prefiro não informar,25,1,Florianópolis,SC,Sul,3,2025-04-05,20,Crítico
+369,Bianca Teixeira Santos,Feminino,27,1,Fortaleza,CE,Nordeste,3,2026-12-18,0,Normal
+370,Camila Neves Neves,Feminino,50,0,São Paulo,SP,Sudeste,3,2026-11-16,1,Normal
+371,Bianca Soares Moreira,Feminino,33,1,Recife,PE,Nordeste,1,2026-11-09,1,Normal
+372,André Xavier Farias,Masculino,34,0,Florianópolis,SC,Sul,3,2026-02-12,10,Crítico
+373,Lívia Fonseca Rocha,Feminino,29,0,Belém,PA,Norte,2,2025-05-26,18,Crítico
+374,Antônio Neves Borges,Masculino,63,1,Porto Velho,RO,Norte,2,2025-04-24,19,Crítico
+375,Rogério Miranda Martins,Masculino,45,0,Santo André,SP,Sudeste,2,2025-11-20,13,Crítico
+376,Gabriela Souza Araújo,Feminino,32,1,São Paulo,SP,Sudeste,4,2026-07-27,4,Normal
+377,Eduardo Pinto Soares,Masculino,21,0,Brasília,DF,Centro-Oeste,3,2026-11-07,1,Normal
+378,Amanda Batista Neves,Feminino,43,0,Osasco,SP,Sudeste,1,2026-11-07,1,Normal
+379,Wesley Rodrigues Santana,Masculino,53,1,Goiânia,GO,Centro-Oeste,1,2026-09-09,3,Normal
+380,Daniela Marques Melo,Feminino,53,0,Fortaleza,CE,Nordeste,2,2026-10-15,2,Normal
+381,Adriana Moraes Moura,Feminino,37,0,São Paulo,SP,Sudeste,1,2026-12-15,0,Normal
+382,Sônia Campos Correia,Feminino,36,0,Campinas,SP,Sudeste,1,2026-09-27,2,Normal
+383,Otávio Borges Cardoso,Masculino,20,1,Recife,PE,Nordeste,3,2026-05-26,6,Normal
+384,Fabiana Dias Rodrigues,Feminino,44,0,São Paulo,SP,Sudeste,1,2026-10-04,2,Normal
+385,Bruna Santana Barbosa,Feminino,50,1,Brasília,DF,Centro-Oeste,3,2026-08-02,4,Normal
+386,José Nunes Melo,Masculino,33,1,São Paulo,SP,Sudeste,2,2025-11-20,13,Crítico
+387,Letícia Nunes Ramos,Feminino,43,1,São Paulo,SP,Sudeste,2,2025-07-10,17,Crítico
+388,Marcos Lima Moura,Masculino,46,1,Caxias do Sul,RS,Sul,1,2026-12-03,0,Normal
+389,Karina Lima Neves,Feminino,28,0,São Paulo,SP,Sudeste,1,2026-12-16,0,Normal
+390,Mateus Lopes Silva,Masculino,55,0,Joinville,SC,Sul,2,2026-02-08,10,Crítico
+391,Renato Monteiro Batista,Masculino,36,1,Manaus,AM,Norte,2,2025-07-26,16,Crítico
+392,Marta Monteiro Farias,Feminino,33,0,São Paulo,SP,Sudeste,2,2026-12-12,0,Normal
+393,Carolina Borges Carvalho,Feminino,49,0,Florianópolis,SC,Sul,1,2026-12-19,0,Normal
+394,Joana Vasconcelos Araújo,Prefiro não informar,48,0,São Bernardo do Campo,SP,Sudeste,1,2026-06-02,6,Normal
+395,José Lima Castro,Masculino,35,1,Joinville,SC,Sul,1,2026-11-26,0,Normal
+396,Isabela Oliveira Pereira,Feminino,59,1,Campinas,SP,Sudeste,3,2025-12-18,12,Crítico
+397,Sandra Fernandes Machado,Feminino,31,1,Santo André,SP,Sudeste,1,2026-12-06,0,Normal
+398,Isabela Magalhães Nunes,Feminino,49,1,Porto Alegre,RS,Sul,3,2026-09-20,3,Normal
+399,Sônia Rezende Freitas,Feminino,65,0,São Bernardo do Campo,SP,Sudeste,1,2025-12-10,12,Crítico
+400,Jéssica Siqueira Mendes,Feminino,18,0,Feira de Santana,BA,Nordeste,1,2026-01-04,11,Crítico
+401,Beatriz Santos Dias,Feminino,61,0,Campinas,SP,Sudeste,1,2026-12-08,0,Normal
+402,Isabela Medeiros Rodrigues,Feminino,18,0,São Luís,MA,Nordeste,1,2026-09-26,2,Normal
+403,Leandro Andrade Nunes,Prefiro não informar,30,1,Curitiba,PR,Sul,3,2025-10-15,14,Crítico
+404,Priscila Ferreira Oliveira,Feminino,18,0,Rio de Janeiro,RJ,Sudeste,2,2026-10-17,2,Normal
+405,Murilo Azevedo Vieira,Masculino,34,1,Fortaleza,CE,Nordeste,2,2026-11-30,0,Normal
+406,Eliane Correia Dias,Feminino,70,1,São Paulo,SP,Sudeste,2,2026-12-12,0,Normal
+407,Tatiane Fonseca Pinto,Feminino,18,1,São Paulo,SP,Sudeste,2,2025-08-06,16,Crítico
+408,Helena Pinto Santana,Feminino,34,0,Santos,SP,Sudeste,1,2025-06-10,18,Crítico
+409,Priscila Batista Santos,Feminino,19,0,Fortaleza,CE,Nordeste,3,2026-12-21,0,Normal
+410,Marcelo Teixeira Azevedo,Masculino,27,1,Recife,PE,Nordeste,3,2026-08-02,4,Normal
+411,Carolina Cardoso Moura,Feminino,37,0,São Paulo,SP,Sudeste,2,2026-09-27,2,Normal
+412,Nelson Farias Gomes,Masculino,61,1,Salvador,BA,Nordeste,3,2026-09-29,2,Normal
+413,Daniela Pereira Mendes,Feminino,50,1,São Paulo,SP,Sudeste,1,2026-10-27,1,Normal
+414,Ricardo Lopes Moura,Masculino,27,1,Recife,PE,Nordeste,2,2025-09-04,15,Crítico
+415,Andreia Duarte Castro,Feminino,37,1,Niterói,RJ,Sudeste,1,2025-12-28,11,Crítico
+416,Adriana Oliveira Carvalho,Feminino,49,0,Ribeirão Preto,SP,Sudeste,1,2025-05-15,19,Crítico
+417,Luiz Barbosa Batista,Masculino,62,0,Santo André,SP,Sudeste,3,2026-12-09,0,Normal
+418,Igor Neves Azevedo,Masculino,47,1,Fortaleza,CE,Nordeste,1,2025-07-16,17,Crítico
+419,Lívia Marques Teixeira,Feminino,40,0,Porto Alegre,RS,Sul,2,2026-10-16,2,Normal
+420,Marcelo Freitas Braga,Masculino,40,1,Curitiba,PR,Sul,2,2026-12-13,0,Normal
+421,Letícia Campos Machado,Feminino,19,0,São Paulo,SP,Sudeste,2,2025-09-04,15,Crítico
+422,Davi Azevedo Correia,Prefiro não informar,84,1,Ribeirão Preto,SP,Sudeste,1,2026-12-20,0,Normal
+423,Davi Costa Fonseca,Masculino,25,0,Feira de Santana,BA,Nordeste,1,2026-12-03,0,Normal
+424,Murilo Araújo Rocha,Masculino,40,1,São Paulo,SP,Sudeste,2,2026-12-19,0,Normal
+425,Cíntia Moreira Martins,Feminino,63,1,Fortaleza,CE,Nordeste,1,2026-12-11,0,Normal
+426,Eduardo Braga Araújo,Masculino,47,0,Rio de Janeiro,RJ,Sudeste,1,2026-09-15,3,Normal
+427,Joana Pinto Santana,Feminino,36,1,Santo André,SP,Sudeste,1,2026-08-06,4,Normal
+428,Alan Fonseca Ramos,Masculino,50,0,Rio de Janeiro,RJ,Sudeste,2,2025-04-24,19,Crítico
+429,Igor Nunes Souza,Masculino,58,0,Belo Horizonte,MG,Sudeste,1,2025-12-12,12,Crítico
+430,Sérgio Rocha Fernandes,Masculino,31,1,Goiânia,GO,Centro-Oeste,1,2026-12-21,0,Normal
+431,Fabiana Dias Castro,Feminino,58,1,São Paulo,SP,Sudeste,2,2026-12-17,0,Normal
+432,Viviane Rezende Miranda,Feminino,18,0,São Paulo,SP,Sudeste,1,2026-11-25,0,Normal
+433,Andreia Ribeiro Cunha,Feminino,18,1,Fortaleza,CE,Nordeste,1,2025-05-14,19,Crítico
+434,Larissa Nunes Mendes,Feminino,68,0,Rio de Janeiro,RJ,Sudeste,2,2025-10-10,14,Crítico
+435,Henrique Freitas Rocha,Masculino,26,1,Santo André,SP,Sudeste,4,2026-08-01,4,Normal
+436,Fernanda Marques Pereira,Feminino,21,1,Rio de Janeiro,RJ,Sudeste,4,2026-10-26,1,Normal
+437,Guilherme Lima Santos,Masculino,49,0,Salvador,BA,Nordeste,1,2026-10-25,1,Normal
+438,Solange Oliveira Fernandes,Feminino,53,0,Curitiba,PR,Sul,1,2026-11-17,1,Normal
+439,Natália Almeida Azevedo,Prefiro não informar,34,0,Recife,PE,Nordeste,1,2026-01-06,11,Crítico
+440,Murilo Moura Souza,Masculino,54,1,Santo André,SP,Sudeste,1,2026-02-12,10,Crítico
+441,Caio Marques Rocha,Masculino,21,1,São Paulo,SP,Sudeste,1,2026-01-18,11,Crítico
+442,Renata Rezende Monteiro,Feminino,38,1,Fortaleza,CE,Nordeste,2,2026-02-06,10,Crítico
+443,Gustavo Vasconcelos Castro,Masculino,44,0,Curitiba,PR,Sul,1,2025-10-03,14,Crítico
+444,Daniela Medeiros Souza,Feminino,26,0,São Bernardo do Campo,SP,Sudeste,1,2025-06-05,18,Crítico
+445,Paulo Ferreira Correia,Masculino,55,1,Feira de Santana,BA,Nordeste,1,2026-09-23,2,Normal
+446,Luiz Miranda Rocha,Masculino,28,0,São Paulo,SP,Sudeste,2,2026-01-29,10,Crítico
+447,Ana Fonseca Andrade,Feminino,26,1,Salvador,BA,Nordeste,1,2025-08-18,16,Crítico
+448,Cláudio Miranda Magalhães,Masculino,18,0,São Bernardo do Campo,SP,Sudeste,1,2026-12-21,0,Normal
+449,Rafael Xavier Xavier,Masculino,54,0,Vitória,ES,Sudeste,3,2025-08-14,16,Crítico
+450,Henrique Fonseca Melo,Masculino,35,0,João Pessoa,PB,Nordeste,1,2026-12-07,0,Normal
+451,João Magalhães Cardoso,Masculino,35,0,Brasília,DF,Centro-Oeste,1,2025-06-19,18,Crítico
+452,Helena Pinto Castro,Feminino,74,0,Belo Horizonte,MG,Sudeste,1,2026-12-12,0,Normal
+453,Marta Rocha Souza,Feminino,25,0,Campo Grande,MS,Centro-Oeste,2,2025-12-31,11,Crítico
+454,Cristiane Teixeira Santos,Feminino,18,0,Vitória,ES,Sudeste,2,2025-11-23,12,Crítico
+455,Jéssica Barros Moura,Feminino,84,1,João Pessoa,PB,Nordeste,1,2026-09-10,3,Normal
+456,Leandro Costa Melo,Masculino,33,0,Porto Alegre,RS,Sul,1,2026-09-02,3,Normal
+457,Marcelo Soares Queiroz,Masculino,47,0,Goiânia,GO,Centro-Oeste,1,2026-09-23,2,Normal
+458,Isabela Queiroz Ramos,Feminino,71,0,São Paulo,SP,Sudeste,1,2026-09-04,3,Normal
+459,Renata Martins Duarte,Feminino,27,1,Recife,PE,Nordeste,2,2026-03-05,9,Crítico
+460,Michele Araújo Queiroz,Feminino,34,0,Belém,PA,Norte,1,2026-01-24,10,Crítico
+461,Davi Melo Fonseca,Masculino,18,1,São Paulo,SP,Sudeste,1,2025-09-24,14,Crítico
+462,Cristiano Moreira Almeida,Masculino,23,0,São Paulo,SP,Sudeste,2,2026-10-22,1,Normal
+463,Paulo Freitas Barros,Masculino,64,1,Brasília,DF,Centro-Oeste,2,2026-11-18,1,Normal
+464,Lívia Braga Alves,Outro,25,0,Rio de Janeiro,RJ,Sudeste,2,2025-09-21,15,Crítico
+465,Gisele Correia Costa,Feminino,35,1,Belo Horizonte,MG,Sudeste,1,2026-10-26,1,Normal
+466,Aline Pinto Nunes,Outro,53,1,São Paulo,SP,Sudeste,2,2025-06-02,18,Crítico
+467,Bárbara Gomes Ferreira,Feminino,67,0,Natal,RN,Nordeste,1,2026-11-12,1,Normal
+468,Bárbara Moura Lima,Feminino,45,1,Belo Horizonte,MG,Sudeste,1,2026-05-13,7,Crítico
+469,Renata Teixeira Alves,Feminino,35,0,Santo André,SP,Sudeste,1,2026-12-21,0,Normal
+470,Wesley Soares Barbosa,Masculino,70,1,São Paulo,SP,Sudeste,3,2026-12-12,0,Normal
+471,Letícia Dias Nascimento,Feminino,19,0,Rio de Janeiro,RJ,Sudeste,1,2025-08-14,16,Crítico
+472,Marcelo Lopes Santana,Masculino,45,1,Salvador,BA,Nordeste,1,2026-03-22,8,Crítico
+473,Simone Borges Oliveira,Feminino,18,1,Ribeirão Preto,SP,Sudeste,1,2026-01-29,10,Crítico
+474,Ana Borges Soares,Feminino,24,1,São Bernardo do Campo,SP,Sudeste,1,2026-05-22,6,Normal
+475,Sérgio Nogueira Teixeira,Masculino,38,1,Curitiba,PR,Sul,2,2026-12-05,0,Normal
+476,Bruna Castro Fonseca,Feminino,47,0,Campinas,SP,Sudeste,2,2025-10-30,13,Crítico
+477,Larissa Rodrigues Correia,Feminino,18,0,Osasco,SP,Sudeste,1,2026-07-22,5,Normal
+478,Bárbara Fernandes Araújo,Feminino,33,1,Ribeirão Preto,SP,Sudeste,2,2025-11-06,13,Crítico
+479,Eduardo Nunes Rocha,Masculino,57,0,Santo André,SP,Sudeste,1,2026-09-16,3,Normal
+480,Larissa Andrade Freitas,Feminino,26,1,Osasco,SP,Sudeste,2,2026-11-19,1,Normal
+481,Cláudio Ramos Vieira,Masculino,43,1,Uberlândia,MG,Sudeste,2,2026-11-09,1,Normal
+482,Marcos Ferreira Farias,Masculino,38,0,Salvador,BA,Nordeste,1,2025-08-05,16,Crítico
+483,Bruno Moraes Fonseca,Masculino,51,1,São Bernardo do Campo,SP,Sudeste,1,2025-09-03,15,Crítico
+484,Hugo Queiroz Barros,Masculino,35,1,Santo André,SP,Sudeste,1,2026-10-12,2,Normal
+485,Beatriz Soares Vieira,Feminino,44,0,Florianópolis,SC,Sul,2,2026-06-24,5,Normal
+486,Cláudia Neves Miranda,Feminino,42,0,Recife,PE,Nordeste,1,2026-12-16,0,Normal
+487,Simone Teixeira Monteiro,Feminino,18,1,Ribeirão Preto,SP,Sudeste,2,2026-12-21,0,Normal
+488,Lívia Ramos Pinto,Feminino,29,0,Joinville,SC,Sul,1,2026-04-27,7,Crítico
+489,Beatriz Martins Rocha,Feminino,44,0,São Paulo,SP,Sudeste,1,2025-08-08,16,Crítico
+490,Marcos Gomes Carvalho,Masculino,50,0,Belém,PA,Norte,3,2026-05-22,6,Normal
+491,Júlio Gomes Almeida,Masculino,46,1,Recife,PE,Nordeste,3,2026-08-18,4,Normal
+492,Lucas Almeida Farias,Prefiro não informar,31,0,São Paulo,SP,Sudeste,4,2025-04-09,20,Crítico
+493,Márcia Lima Barros,Feminino,28,0,Natal,RN,Nordeste,2,2025-12-03,12,Crítico
+494,Cíntia Duarte Fernandes,Prefiro não informar,48,0,Ribeirão Preto,SP,Sudeste,1,2026-10-08,2,Normal
+495,Leandro Gonçalves Rodrigues,Masculino,51,0,Belo Horizonte,MG,Sudeste,1,2026-12-19,0,Normal
+496,Júlio Miranda Martins,Masculino,44,0,Caxias do Sul,RS,Sul,2,2026-12-11,0,Normal
+497,Rogério Correia Gomes,Outro,33,0,São Paulo,SP,Sudeste,3,2026-12-19,0,Normal
+498,Leandro Araújo Nogueira,Masculino,30,1,São Paulo,SP,Sudeste,1,2026-12-18,0,Normal
+499,Eliane Correia Lopes,Feminino,31,1,Belo Horizonte,MG,Sudeste,3,2026-11-24,0,Normal
+500,Aline Soares Carvalho,Feminino,38,1,Uberlândia,MG,Sudeste,2,2025-04-03,20,Crítico
+501,Camila Freitas Pinto,Feminino,36,0,Rio de Janeiro,RJ,Sudeste,1,2026-09-08,3,Normal
+502,Carlos Batista Braga,Masculino,60,1,São Paulo,SP,Sudeste,2,2026-11-16,1,Normal
+503,Vera Azevedo Fernandes,Feminino,51,0,São Paulo,SP,Sudeste,2,2026-06-17,6,Normal
+504,Aline Machado Rezende,Feminino,18,0,São Paulo,SP,Sudeste,1,2026-10-29,1,Normal
+505,Débora Alves Vieira,Feminino,49,0,Recife,PE,Nordeste,3,2026-11-05,1,Normal
+506,Priscila Costa Rocha,Feminino,46,1,Fortaleza,CE,Nordeste,1,2026-10-22,1,Normal
+507,Ana Borges Nunes,Feminino,33,0,Rio de Janeiro,RJ,Sudeste,1,2026-02-24,9,Crítico
+508,Marcelo Soares Monteiro,Masculino,39,1,São Bernardo do Campo,SP,Sudeste,4,2026-12-17,0,Normal
+509,Gustavo Moreira Miranda,Masculino,33,0,Santo André,SP,Sudeste,2,2026-03-31,8,Crítico
+510,Letícia Barbosa Xavier,Feminino,60,1,Caxias do Sul,RS,Sul,1,2026-08-18,4,Normal
+511,Márcio Costa Fonseca,Masculino,27,1,Brasília,DF,Centro-Oeste,4,2025-11-15,13,Crítico
+512,Regina Marques Andrade,Feminino,26,1,São Paulo,SP,Sudeste,2,2026-12-09,0,Normal
+513,Regina Silva Gonçalves,Feminino,32,1,São Paulo,SP,Sudeste,4,2026-12-21,0,Normal
+514,Alexandre Lopes Rodrigues,Masculino,31,1,Belo Horizonte,MG,Sudeste,2,2025-06-17,18,Crítico
+515,Simone Xavier Rodrigues,Feminino,30,0,Recife,PE,Nordeste,3,2026-04-02,8,Crítico
+516,Cláudia Ferreira Rezende,Feminino,42,1,Fortaleza,CE,Nordeste,3,2026-11-15,1,Normal
+517,Helena Neves Braga,Feminino,43,1,Recife,PE,Nordeste,1,2026-01-21,11,Crítico
+518,Murilo Mendes Batista,Masculino,21,1,Feira de Santana,BA,Nordeste,2,2026-10-21,2,Normal
+519,Murilo Mendes Ferreira,Masculino,43,0,São Paulo,SP,Sudeste,1,2026-10-20,2,Normal
+520,Joana Magalhães Teixeira,Feminino,42,1,Osasco,SP,Sudeste,2,2026-01-22,10,Crítico
+521,Vera Miranda Castro,Feminino,58,0,Natal,RN,Nordeste,2,2025-11-11,13,Crítico
+522,Priscila Alves Barros,Feminino,18,0,Niterói,RJ,Sudeste,4,2025-07-22,16,Crítico
+523,Gustavo Silva Queiroz,Masculino,64,1,São Paulo,SP,Sudeste,2,2025-11-21,13,Crítico
+524,Alexandre Rodrigues Lima,Masculino,37,0,Recife,PE,Nordeste,2,2025-11-24,12,Crítico
+525,Larissa Santos Lima,Feminino,25,1,Goiânia,GO,Centro-Oeste,2,2026-06-14,6,Normal
+526,Bruno Magalhães Lima,Masculino,44,1,Rio de Janeiro,RJ,Sudeste,2,2026-10-06,2,Normal
+527,Marta Duarte Moreira,Feminino,41,1,João Pessoa,PB,Nordeste,1,2026-11-21,1,Normal
+528,Cíntia Azevedo Siqueira,Feminino,18,0,Fortaleza,CE,Nordeste,1,2025-09-12,15,Crítico
+529,Cláudio Gomes Soares,Masculino,43,1,São Paulo,SP,Sudeste,2,2026-11-05,1,Normal
+530,Leonardo Oliveira Marques,Masculino,19,0,Niterói,RJ,Sudeste,4,2026-11-12,1,Normal
+531,Karina Batista Magalhães,Feminino,31,0,Rio de Janeiro,RJ,Sudeste,2,2026-12-17,0,Normal
+532,Ana Xavier Correia,Prefiro não informar,72,0,Maceió,AL,Nordeste,2,2026-09-07,3,Normal
+533,Sérgio Campos Almeida,Masculino,59,1,São Bernardo do Campo,SP,Sudeste,2,2026-07-27,4,Normal
+534,Cláudia Batista Moreira,Feminino,18,0,Niterói,RJ,Sudeste,1,2026-06-09,6,Normal
+535,Sandra Magalhães Silva,Feminino,52,1,Campinas,SP,Sudeste,2,2026-02-06,10,Crítico
+536,Vera Medeiros Oliveira,Feminino,61,0,São Paulo,SP,Sudeste,2,2026-04-18,8,Crítico
+537,Lívia Ramos Fonseca,Feminino,43,1,Santos,SP,Sudeste,2,2026-05-04,7,Crítico
+538,Thiago Moraes Oliveira,Masculino,36,1,São Paulo,SP,Sudeste,1,2026-09-03,3,Normal
+539,Vinícius Carvalho Vasconcelos,Masculino,28,1,Fortaleza,CE,Nordeste,1,2026-04-28,7,Crítico
+540,Aline Andrade Pinto,Feminino,18,1,São Paulo,SP,Sudeste,1,2026-10-15,2,Normal
+541,Lívia Pereira Magalhães,Feminino,61,1,São Paulo,SP,Sudeste,2,2025-11-19,13,Crítico
+542,Carla Ferreira Correia,Feminino,39,1,Ribeirão Preto,SP,Sudeste,1,2026-11-03,1,Normal
+543,Cíntia Nascimento Nogueira,Feminino,43,1,São Bernardo do Campo,SP,Sudeste,2,2026-07-11,5,Normal
+544,Rafael Souza Carvalho,Masculino,58,0,Belém,PA,Norte,3,2026-12-05,0,Normal
+545,Isabela Lima Santos,Feminino,58,1,São Paulo,SP,Sudeste,2,2026-01-26,10,Crítico
+546,Letícia Correia Machado,Outro,56,1,Porto Alegre,RS,Sul,1,2025-05-08,19,Crítico
+547,Andreia Xavier Almeida,Feminino,32,0,Salvador,BA,Nordeste,2,2026-03-11,9,Crítico
+548,José Santana Nunes,Masculino,45,0,Feira de Santana,BA,Nordeste,1,2026-05-05,7,Crítico
+549,Bruna Rezende Vasconcelos,Feminino,70,1,Rio de Janeiro,RJ,Sudeste,2,2026-12-17,0,Normal
+550,Ana Lopes Cunha,Feminino,37,1,Rio de Janeiro,RJ,Sudeste,2,2026-02-08,10,Crítico
+551,Gisele Cunha Alves,Feminino,18,1,Belo Horizonte,MG,Sudeste,2,2025-07-12,17,Crítico
+552,Pedro Carvalho Farias,Masculino,26,1,Rio de Janeiro,RJ,Sudeste,2,2026-10-21,2,Normal
+553,Edson Melo Fernandes,Masculino,73,0,Santo André,SP,Sudeste,1,2026-08-10,4,Normal
+554,Cíntia Almeida Fonseca,Feminino,32,0,Recife,PE,Nordeste,4,2026-01-23,10,Crítico
+555,Gabriel Ramos Magalhães,Masculino,34,0,Rio de Janeiro,RJ,Sudeste,1,2026-12-20,0,Normal
+556,Pedro Rocha Santos,Masculino,49,1,Belo Horizonte,MG,Sudeste,2,2026-02-12,10,Crítico
+557,Leonardo Xavier Lima,Masculino,50,0,Recife,PE,Nordeste,2,2025-10-29,13,Crítico
+558,Ricardo Gomes Vieira,Masculino,22,1,Goiânia,GO,Centro-Oeste,3,2025-04-18,20,Crítico
+559,Marcelo Campos Fernandes,Masculino,37,0,Manaus,AM,Norte,2,2026-11-17,1,Normal
+560,Rafael Nogueira Dias,Masculino,50,0,Florianópolis,SC,Sul,2,2025-04-02,20,Crítico
+561,Ana Nascimento Pinto,Feminino,64,0,São Paulo,SP,Sudeste,1,2026-09-02,3,Normal
+562,Bruna Duarte Santos,Feminino,36,1,São Paulo,SP,Sudeste,1,2026-05-09,7,Crítico
+563,Pedro Teixeira Siqueira,Masculino,54,1,Rio de Janeiro,RJ,Sudeste,2,2026-12-10,0,Normal
+564,Eduardo Moreira Farias,Masculino,41,0,Osasco,SP,Sudeste,4,2026-11-14,1,Normal
+565,Marcos Marques Machado,Masculino,47,1,Salvador,BA,Nordeste,2,2025-07-25,16,Crítico
+566,Fábio Ferreira Borges,Masculino,36,0,Porto Alegre,RS,Sul,2,2025-12-28,11,Crítico
+567,César Cardoso Silva,Masculino,60,1,São Bernardo do Campo,SP,Sudeste,1,2026-02-05,10,Crítico
+568,Gabriel Oliveira Silva,Masculino,26,1,Fortaleza,CE,Nordeste,5,2025-09-26,14,Crítico
+569,Cláudio Mendes Teixeira,Masculino,47,1,Salvador,BA,Nordeste,3,2026-04-30,7,Crítico
+570,Juliana Correia Gonçalves,Feminino,52,0,Salvador,BA,Nordeste,1,2025-12-22,11,Crítico
+571,Elisângela Nascimento Moraes,Feminino,36,1,Rio de Janeiro,RJ,Sudeste,5,2026-02-12,10,Crítico
+572,Lívia Souza Ferreira,Feminino,18,1,Osasco,SP,Sudeste,2,2025-05-09,19,Crítico
+573,Gabriela Medeiros Moreira,Feminino,23,1,Porto Alegre,RS,Sul,2,2026-07-08,5,Normal
+574,Ricardo Cardoso Silva,Masculino,18,0,Belo Horizonte,MG,Sudeste,2,2026-07-06,5,Normal
+575,Júlio Fonseca Ferreira,Masculino,59,1,São Paulo,SP,Sudeste,1,2026-06-07,6,Normal
+576,Lívia Moreira Moreira,Feminino,20,1,Campinas,SP,Sudeste,1,2025-11-11,13,Crítico
+577,Cláudio Cardoso Alves,Masculino,24,1,Rio de Janeiro,RJ,Sudeste,2,2026-02-12,10,Crítico
+578,Daniela Neves Ribeiro,Feminino,46,1,São Paulo,SP,Sudeste,4,2026-03-08,9,Crítico
+579,Eduardo Vasconcelos Moraes,Masculino,36,0,Santo André,SP,Sudeste,1,2026-01-08,11,Crítico
+580,Carolina Nascimento Souza,Feminino,50,0,Belém,PA,Norte,1,2025-12-23,11,Crítico
+581,José Fonseca Lima,Masculino,45,0,Santos,SP,Sudeste,4,2026-12-17,0,Normal
+582,Amanda Melo Ramos,Feminino,39,0,Florianópolis,SC,Sul,1,2025-06-13,18,Crítico
+583,Priscila Queiroz Duarte,Feminino,34,1,Rio de Janeiro,RJ,Sudeste,2,2025-04-23,19,Crítico
+584,Ana Rocha Queiroz,Feminino,28,0,Porto Alegre,RS,Sul,1,2026-12-21,0,Normal
+585,Gabriel Farias Queiroz,Masculino,46,0,Belo Horizonte,MG,Sudeste,3,2026-12-12,0,Normal
+586,Regina Neves Castro,Feminino,42,0,Salvador,BA,Nordeste,2,2026-04-10,8,Crítico
+587,Anderson Xavier Castro,Masculino,18,1,Londrina,PR,Sul,1,2026-12-17,0,Normal
+588,Vera Dias Ferreira,Feminino,44,1,Curitiba,PR,Sul,2,2025-04-25,19,Crítico
+589,Bruna Cardoso Borges,Feminino,43,0,Belém,PA,Norte,1,2026-01-10,11,Crítico
+590,Leandro Marques Teixeira,Masculino,37,1,Joinville,SC,Sul,3,2025-07-20,17,Crítico
+591,Mariana Braga Mendes,Feminino,38,0,Florianópolis,SC,Sul,2,2026-10-22,1,Normal
+592,Carolina Magalhães Dias,Feminino,49,1,São Paulo,SP,Sudeste,2,2026-12-04,0,Normal
+593,Amanda Machado Freitas,Feminino,61,0,São Paulo,SP,Sudeste,1,2026-09-29,2,Normal
+594,Leonardo Borges Alves,Masculino,45,1,Vitória,ES,Sudeste,2,2026-01-16,11,Crítico
+595,Tatiane Freitas Lima,Feminino,44,1,Brasília,DF,Centro-Oeste,1,2026-06-02,6,Normal
+596,Camila Miranda Miranda,Feminino,57,1,Curitiba,PR,Sul,1,2026-05-09,7,Crítico
+597,Carlos Lopes Barbosa,Masculino,44,1,Fortaleza,CE,Nordeste,1,2026-08-14,4,Normal
+598,Letícia Gonçalves Miranda,Feminino,61,1,Londrina,PR,Sul,1,2026-11-01,1,Normal
+599,Isabela Mendes Nascimento,Outro,35,1,Santos,SP,Sudeste,2,2026-12-13,0,Normal
+600,Marcelo Vasconcelos Barros,Masculino,40,1,Salvador,BA,Nordeste,2,2025-04-21,20,Crítico
+601,Mariana Barros Gomes,Feminino,29,1,São Bernardo do Campo,SP,Sudeste,2,2025-07-24,16,Crítico
+602,Luciana Alves Fonseca,Feminino,49,1,Recife,PE,Nordeste,2,2026-10-25,1,Normal
+603,Eliane Freitas Batista,Feminino,36,1,Santo André,SP,Sudeste,1,2025-06-10,18,Crítico
+604,Daniela Nunes Santos,Feminino,34,0,São Bernardo do Campo,SP,Sudeste,2,2025-12-18,12,Crítico
+605,Edson Oliveira Medeiros,Masculino,30,0,Niterói,RJ,Sudeste,1,2026-12-16,0,Normal
+606,Priscila Nascimento Alves,Feminino,84,1,João Pessoa,PB,Nordeste,2,2026-09-20,3,Normal
+607,Amanda Cardoso Machado,Feminino,28,1,Campinas,SP,Sudeste,1,2026-08-26,3,Normal
+608,Rodrigo Santana Braga,Masculino,25,0,Campinas,SP,Sudeste,3,2025-10-27,13,Crítico
+609,Fernando Mendes Souza,Masculino,47,1,São Paulo,SP,Sudeste,1,2025-11-25,12,Crítico
+610,Davi Nascimento Pereira,Prefiro não informar,32,0,Feira de Santana,BA,Nordeste,1,2025-07-28,16,Crítico
+611,Gabriela Fernandes Soares,Feminino,44,1,São Paulo,SP,Sudeste,2,2025-06-01,18,Crítico
+612,Bruna Farias Rezende,Feminino,63,0,São Luís,MA,Nordeste,1,2025-09-27,14,Crítico
+613,Marcelo Moura Marques,Masculino,51,1,Salvador,BA,Nordeste,1,2025-09-21,15,Crítico
+614,Bárbara Alves Azevedo,Feminino,51,0,Ribeirão Preto,SP,Sudeste,2,2026-08-10,4,Normal
+615,Leandro Dias Rodrigues,Masculino,59,0,São Paulo,SP,Sudeste,3,2026-01-26,10,Crítico
+616,Patrícia Silva Pinto,Feminino,53,1,Belo Horizonte,MG,Sudeste,1,2026-11-01,1,Normal
+617,Gustavo Nascimento Xavier,Masculino,25,1,São Paulo,SP,Sudeste,2,2026-05-28,6,Normal
+618,Paulo Xavier Farias,Masculino,18,1,Rio de Janeiro,RJ,Sudeste,1,2026-07-05,5,Normal
+619,João Araújo Correia,Masculino,39,1,Feira de Santana,BA,Nordeste,4,2026-09-23,2,Normal
+620,Luciana Duarte Farias,Feminino,44,0,São Paulo,SP,Sudeste,2,2026-06-03,6,Normal
+621,Regina Moreira Fonseca,Feminino,61,1,Recife,PE,Nordeste,1,2026-11-24,0,Normal
+622,Daniela Ramos Correia,Feminino,35,1,São Paulo,SP,Sudeste,2,2025-12-10,12,Crítico
+623,Alessandra Borges Correia,Feminino,43,1,Londrina,PR,Sul,2,2025-04-17,20,Crítico
+624,Paulo Vasconcelos Magalhães,Masculino,23,1,São Paulo,SP,Sudeste,2,2026-11-30,0,Normal
+625,André Mendes Azevedo,Masculino,37,1,Curitiba,PR,Sul,2,2026-05-22,6,Normal
+626,Elisângela Ribeiro Barros,Feminino,43,1,Londrina,PR,Sul,1,2026-06-20,6,Normal
+627,Viviane Lopes Santos,Feminino,67,0,Curitiba,PR,Sul,3,2026-12-01,0,Normal
+628,Rogério Neves Lima,Masculino,41,0,Florianópolis,SC,Sul,2,2026-06-20,6,Normal
+629,Rafael Rocha Duarte,Masculino,29,1,São Paulo,SP,Sudeste,1,2026-10-24,1,Normal
+630,Lucas Rodrigues Farias,Masculino,46,0,Salvador,BA,Nordeste,1,2026-11-21,1,Normal
+631,Eliane Teixeira Machado,Feminino,33,0,Rio de Janeiro,RJ,Sudeste,2,2026-07-25,4,Normal
+632,Anderson Oliveira Borges,Masculino,46,1,São Bernardo do Campo,SP,Sudeste,1,2026-12-20,0,Normal
+633,Luciana Pereira Lopes,Feminino,61,0,Salvador,BA,Nordeste,3,2026-08-12,4,Normal
+634,Nelson Farias Rodrigues,Masculino,46,1,Salvador,BA,Nordeste,1,2026-09-19,3,Normal
+635,Marcos Borges Freitas,Masculino,56,1,Osasco,SP,Sudeste,1,2026-09-12,3,Normal
+636,Wagner Farias Moraes,Masculino,49,0,Rio de Janeiro,RJ,Sudeste,2,2026-12-01,0,Normal
+637,Vera Almeida Araújo,Feminino,32,1,Rio de Janeiro,RJ,Sudeste,3,2026-11-28,0,Normal
+638,Murilo Moura Nunes,Masculino,27,0,Brasília,DF,Centro-Oeste,3,2025-03-21,21,Crítico
+639,Alan Nunes Duarte,Masculino,25,1,João Pessoa,PB,Nordeste,3,2026-10-12,2,Normal
+640,Wagner Neves Nunes,Masculino,50,0,Curitiba,PR,Sul,3,2026-12-10,0,Normal
+641,Marcos Oliveira Rocha,Masculino,46,1,Osasco,SP,Sudeste,3,2026-08-31,3,Normal
+642,Guilherme Barros Fonseca,Masculino,25,1,Rio de Janeiro,RJ,Sudeste,2,2026-01-17,11,Crítico
+643,Pedro Fonseca Santana,Masculino,44,1,Brasília,DF,Centro-Oeste,1,2025-11-01,13,Crítico
+644,Fabiana Souza Santana,Feminino,54,1,Santo André,SP,Sudeste,1,2025-12-01,12,Crítico
+645,Tatiane Santos Batista,Feminino,69,0,Salvador,BA,Nordeste,1,2025-10-13,14,Crítico
+646,Aline Ferreira Vieira,Feminino,22,1,Recife,PE,Nordeste,1,2026-12-16,0,Normal
+647,Helena Santos Borges,Feminino,28,1,São Paulo,SP,Sudeste,1,2026-07-07,5,Normal
+648,Vinícius Ferreira Borges,Masculino,44,1,Belo Horizonte,MG,Sudeste,1,2026-07-12,5,Normal
+649,Viviane Pinto Vieira,Feminino,38,1,Campinas,SP,Sudeste,3,2025-11-16,13,Crítico
+650,Alexandre Freitas Miranda,Masculino,36,0,Curitiba,PR,Sul,1,2026-01-10,11,Crítico
+651,Vinícius Carvalho Rocha,Masculino,51,1,Campinas,SP,Sudeste,2,2026-10-16,2,Normal
+652,Caio Rocha Rodrigues,Masculino,37,0,São Paulo,SP,Sudeste,2,2026-11-03,1,Normal
+653,Thiago Teixeira Barros,Masculino,18,0,Rio de Janeiro,RJ,Sudeste,1,2026-11-17,1,Normal
+654,Luiz Dias Costa,Masculino,18,0,Santo André,SP,Sudeste,2,2025-05-06,19,Crítico
+655,Raquel Barbosa Borges,Feminino,64,0,São Paulo,SP,Sudeste,3,2026-10-15,2,Normal
+656,Nelson Xavier Duarte,Masculino,42,0,Goiânia,GO,Centro-Oeste,2,2025-12-06,12,Crítico
+657,Wagner Lopes Silva,Masculino,35,0,São Paulo,SP,Sudeste,1,2026-07-01,5,Normal
+658,Sônia Carvalho Andrade,Feminino,36,1,Belém,PA,Norte,2,2026-10-29,1,Normal
+659,Diego Costa Farias,Masculino,30,1,Natal,RN,Nordeste,2,2025-12-07,12,Crítico
+660,Gisele Vasconcelos Cunha,Feminino,47,1,Belo Horizonte,MG,Sudeste,2,2025-05-26,18,Crítico
+661,Edson Fonseca Monteiro,Masculino,43,0,Belém,PA,Norte,2,2026-06-30,5,Normal
+662,Gabriel Monteiro Campos,Masculino,37,1,Florianópolis,SC,Sul,1,2026-12-16,0,Normal
+663,Edson Ramos Santos,Masculino,59,1,São Paulo,SP,Sudeste,1,2026-07-04,5,Normal
+664,Gabriela Gonçalves Soares,Feminino,46,1,Londrina,PR,Sul,1,2026-03-14,9,Crítico
+665,Tatiane Siqueira Machado,Feminino,41,0,São Bernardo do Campo,SP,Sudeste,2,2026-06-13,6,Normal
+666,Vanessa Gonçalves Ribeiro,Feminino,43,1,Campinas,SP,Sudeste,1,2026-09-21,3,Normal
+667,Nelson Lima Lopes,Masculino,26,1,Cuiabá,MT,Centro-Oeste,1,2026-08-24,3,Normal
+668,Tatiane Nunes Costa,Feminino,27,0,São Paulo,SP,Sudeste,3,2026-02-08,10,Crítico
+669,Pedro Lopes Barros,Masculino,43,1,Vitória,ES,Sudeste,2,2026-04-30,7,Crítico
+670,Edson Alves Campos,Masculino,52,1,Rio de Janeiro,RJ,Sudeste,2,2025-11-15,13,Crítico
+671,Regina Miranda Pinto,Feminino,22,1,Salvador,BA,Nordeste,4,2025-04-24,19,Crítico
+672,Joana Araújo Freitas,Feminino,36,0,Rio de Janeiro,RJ,Sudeste,1,2026-11-27,0,Normal
+673,Rosana Santana Moreira,Feminino,30,1,Fortaleza,CE,Nordeste,2,2025-10-26,13,Crítico
+674,Rodrigo Ribeiro Siqueira,Masculino,35,0,Uberlândia,MG,Sudeste,1,2025-05-27,18,Crítico
+675,Bianca Medeiros Nunes,Feminino,34,0,Manaus,AM,Norte,2,2026-11-13,1,Normal
+676,Pedro Nunes Queiroz,Masculino,35,1,Belo Horizonte,MG,Sudeste,2,2026-05-15,7,Crítico
+677,Débora Alves Carvalho,Feminino,33,0,Cuiabá,MT,Centro-Oeste,2,2025-12-14,12,Crítico
+678,Otávio Pinto Lima,Masculino,22,0,Goiânia,GO,Centro-Oeste,1,2026-12-06,0,Normal
+679,Edson Castro Oliveira,Masculino,25,1,Salvador,BA,Nordeste,2,2025-10-09,14,Crítico
+680,Bruno Gonçalves Fonseca,Masculino,18,0,Porto Alegre,RS,Sul,1,2026-07-22,5,Normal
+681,Mateus Alves Fonseca,Masculino,79,1,Fortaleza,CE,Nordeste,1,2026-06-06,6,Normal
+682,Vera Moreira Soares,Feminino,56,1,Belém,PA,Norte,1,2025-12-04,12,Crítico
+683,Alexandre Correia Gomes,Masculino,39,1,São Paulo,SP,Sudeste,1,2026-12-04,0,Normal
+684,Carolina Queiroz Fonseca,Feminino,61,1,Fortaleza,CE,Nordeste,2,2026-10-18,2,Normal
+685,Juliana Nogueira Nunes,Feminino,54,1,São Paulo,SP,Sudeste,1,2026-11-11,1,Normal
+686,Vera Moura Dias,Feminino,24,1,Osasco,SP,Sudeste,1,2026-11-14,1,Normal
+687,Rosana Nascimento Barros,Feminino,21,1,Goiânia,GO,Centro-Oeste,1,2026-09-13,3,Normal
+688,André Cardoso Ribeiro,Masculino,40,1,Rio de Janeiro,RJ,Sudeste,3,2026-03-26,8,Crítico
+689,Sônia Barbosa Machado,Feminino,23,0,Belém,PA,Norte,1,2026-06-10,6,Normal
+690,Sandra Ribeiro Borges,Feminino,59,0,São Paulo,SP,Sudeste,2,2025-08-30,15,Crítico
+691,Cíntia Melo Nunes,Feminino,56,1,Campinas,SP,Sudeste,1,2026-12-14,0,Normal
+692,Douglas Correia Dias,Masculino,36,1,São Paulo,SP,Sudeste,1,2025-09-06,15,Crítico
+693,Marta Rezende Monteiro,Feminino,59,1,São Bernardo do Campo,SP,Sudeste,3,2026-10-18,2,Normal
+694,Elisângela Costa Moreira,Feminino,27,1,Uberlândia,MG,Sudeste,4,2026-12-15,0,Normal
+695,Luana Freitas Martins,Feminino,47,1,São Paulo,SP,Sudeste,1,2025-05-08,19,Crítico
+696,Rodrigo Monteiro Fonseca,Masculino,50,1,Salvador,BA,Nordeste,4,2025-09-07,15,Crítico
+697,Bianca Magalhães Xavier,Feminino,44,1,São Paulo,SP,Sudeste,3,2026-03-04,9,Crítico
+698,Paulo Gonçalves Miranda,Masculino,47,0,Brasília,DF,Centro-Oeste,1,2025-06-25,17,Crítico
+699,Patrícia Melo Azevedo,Feminino,44,1,Salvador,BA,Nordeste,2,2025-10-20,14,Crítico
+700,Bruna Pinto Campos,Feminino,50,1,Brasília,DF,Centro-Oeste,2,2026-05-07,7,Crítico

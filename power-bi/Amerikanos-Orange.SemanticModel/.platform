@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Amerikanos-Orange"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b9fb9df3-bf1c-40ba-a41c-c910448199c9"
+  }
+}

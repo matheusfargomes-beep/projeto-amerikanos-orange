@@ -1,0 +1,12 @@
+relationship f06c2d77-7990-9868-fc16-f582ac8efd94
+	fromColumn: Pedidos.id_cliente
+	toColumn: Clientes.id_cliente
+
+relationship a349e2e0-2af3-8725-22fc-9c2f27e6812f
+	fromColumn: Itens.id_pedido
+	toColumn: Pedidos.id_pedido
+
+relationship 4b61cdf7-4e91-7f1f-799b-14da0b69de5e
+	fromColumn: Pedidos.data_pedido
+	toColumn: Calendario.Data
+

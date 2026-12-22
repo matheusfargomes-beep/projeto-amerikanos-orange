@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Amerikanos-Orange"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "32a9c0d0-6791-4d45-800b-215000acbda8"
+  }
+}
